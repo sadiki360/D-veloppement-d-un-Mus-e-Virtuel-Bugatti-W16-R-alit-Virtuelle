@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "V-01",
+  "fingerprint": "58f6699692e2f096f2c69c6c8aa3016ae549665537f60c84b729a1221a871dfc",
+  "sourceHash": "cd3ff07b664d7a977df36d31eac2d485ec2f7ece00de885efeb693099bc10c25",
+  "toolkitHash": "017d7017fcc1d1b79af62adeffb005db22b5636bfb88255eb984dfaa6a1e33db",
+  "before": {
+    "format": "GLB",
+    "fileBytes": 86032968,
+    "totalBytes": 86032968,
+    "meshes": 66,
+    "vertices": 1885732,
+    "triangles": 2527158,
+    "sceneTriangles": 2527158,
+    "submeshes": 66,
+    "materials": 11,
+    "textures": 0,
+    "images": [],
+    "dimensions": [
+      4.2897266,
+      1.6305674,
+      5.2872797
+    ],
+    "animations": 0,
+    "skins": 0,
+    "meshInstances": 66,
+    "repeatedInstances": 0,
+    "duplicateMeshes": 0,
+    "geometryBytes": 85968120,
+    "rgbaMipBytes": 0,
+    "materialExtensions": [
+      "KHR_materials_specular"
+    ],
+    "alphaMaterials": 0,
+    "complexity": "Critique",
+    "target": 60000
+  },
+  "variants": [
+    {
+      "lod": 0,
+      "path": "Assets/Optimized/Models/V-01.glb",
+      "budget": 60000,
+      "bytes": 3552100,
+      "sha256": "1a6dc18dba8ad65e5e2e6124e360e9cc3c2edc928f9ac1490614d9b9cfdc4860",
+      "dimensions": [
+        4.2897264,
+        1.6305674,
+        5.2872797
+      ],
+      "vertices": 104727,
+      "triangles": 59890,
+      "geometryBytes": 3485684,
+      "dimensionDrift": 0.0
+    },
+    {
+      "lod": 1,
+      "path": "Assets/Optimized/Meshes/V-01-LOD1.glb",
+      "budget": 27000,
+      "bytes": 1802484,
+      "sha256": "46bf0115f9140db3997da78cdbb28f7ea3b1239b782ff48ae5c64a52d0db5dd9",
+      "dimensions": [
+        4.2897264,
+        1.6305674,
+        5.2872797
+      ],
+      "vertices": 52572,
+      "triangles": 27012,
+      "geometryBytes": 1736272,
+      "dimensionDrift": 0.0
+    },
+    {
+      "lod": 2,
+      "path": "Assets/Optimized/Meshes/V-01-LOD2.glb",
+      "budget": 10800,
+      "bytes": 800012,
+      "sha256": "b6f4cf0e6067e2971a0c34a04c3752b01e9ef410d0b04ddc1e36f26ce985b82b",
+      "dimensions": [
+        4.2897264,
+        1.6305674,
+        5.2872797
+      ],
+      "vertices": 22079,
+      "triangles": 10799,
+      "geometryBytes": 734042,
+      "dimensionDrift": 0.0
+    }
+  ],
+  "textureVariants": [],
+  "optimizedBytes": 6154596,
+  "status": "Contrôle visuel requis",
+  "warnings": []
+}

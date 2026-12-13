@@ -1,0 +1,15 @@
+{
+    "scene": "Assets/Scenes/BugattiMuseum.unity",
+    "exhibits": 22,
+    "grabReady": 21,
+    "fixedReady": 1,
+    "labels": 22,
+    "images": 22,
+    "narrations": 21,
+    "sharedPanel": true,
+    "sharedAudio": true,
+    "warnings": [
+        "M-13 • narration indisponible, commandes désactivées."
+    ],
+    "errors": []
+}

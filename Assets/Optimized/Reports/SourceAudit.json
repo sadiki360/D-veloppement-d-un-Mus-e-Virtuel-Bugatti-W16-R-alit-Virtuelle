@@ -1,0 +1,1528 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "M-01",
+      "name": "Engine And Gearbox Assembly",
+      "source": "Assets/Pieces/M-01_EngineAndGearboxAssembly/5e5f90823368baa9cc53af5b3d62930e.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 90138952,
+        "totalBytes": 90138952,
+        "meshes": 1,
+        "vertices": 910702,
+        "triangles": 1498118,
+        "sceneTriangles": 1498118,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 5751062,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 21279290,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 15986729,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          0.663473,
+          0.5513562,
+          1.0397292
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 47119880,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 120000,
+        "sourceHash": "ef17d6e590522a0789ddc8cb10da71af1a09d6deb7e8ec2b14b7c9056e6f0255"
+      },
+      "image": "Assets/Pieces/M-01_EngineAndGearboxAssembly/M-01_EngineAndGearboxAssembly.png",
+      "audio": "Assets/Pieces/M-01_EngineAndGearboxAssembly/page_13_M-01_Engine_and_Gearbox_Assembly.mp3"
+    },
+    {
+      "id": "M-02",
+      "name": "Engine Block",
+      "source": "Assets/Pieces/M-02_EngineBlock/4d9d408cfaf86a4cb2aab86198f9a098.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 85394844,
+        "totalBytes": 85394844,
+        "meshes": 1,
+        "vertices": 906533,
+        "triangles": 1493760,
+        "sceneTriangles": 1493760,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 6651324,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 19952570,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 11854786,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          0.833566,
+          0.4746212,
+          1.0087202
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 46934176,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 60000,
+        "sourceHash": "11ac7e9ac2f6027827d11ef0b5eaae5d00d20d92920c42ed49b7579325f14c5e"
+      },
+      "image": "Assets/Pieces/M-02_EngineBlock/M-02_EngineBlock.png",
+      "audio": "Assets/Pieces/M-02_EngineBlock/page_14_M-02_Engine_Block.mp3"
+    },
+    {
+      "id": "M-03",
+      "name": "Cylinder Head And Camshafts",
+      "source": "Assets/Pieces/M-03_CylinderHeadAndCamshafts/01e8c50456f9700153da83dd1ed37e2c.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 81962952,
+        "totalBytes": 81962952,
+        "meshes": 1,
+        "vertices": 931757,
+        "triangles": 1500000,
+        "sceneTriangles": 1500000,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 6483684,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 19734896,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 7926162,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.151251,
+          0.5692601,
+          0.4157421
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 47816224,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 55000,
+        "sourceHash": "38b34dd45d7d6d32d64c8ae3f41e84f0fc8682906166060db60f9be4d3c2631e"
+      },
+      "image": "Assets/Pieces/M-03_CylinderHeadAndCamshafts/M-03_CylinderHeadAndCamshafts.png",
+      "audio": "Assets/Pieces/M-03_CylinderHeadAndCamshafts/page_14_M-03_Cylinder_Head_and_Camshafts.mp3"
+    },
+    {
+      "id": "M-04",
+      "name": "Crankshaft",
+      "source": "Assets/Pieces/M-04_Crankshaft/4262076006c6dae13970954870bf3bf6.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 76845932,
+        "totalBytes": 76845932,
+        "meshes": 1,
+        "vertices": 860830,
+        "triangles": 1500000,
+        "sceneTriangles": 1500000,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 6447499,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 15788357,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 9061527,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.199463,
+          0.2138011,
+          0.2101751
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 45546560,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 30000,
+        "sourceHash": "2a4115b08ed52274c2206e8566ca430d8b9ff175b26ea8d92ec13b3d492303d4"
+      },
+      "image": "Assets/Pieces/M-04_Crankshaft/M-04_Crankshaft.png",
+      "audio": "Assets/Pieces/M-04_Crankshaft/page_15_M-04_Crankshaft.mp3"
+    },
+    {
+      "id": "M-05",
+      "name": "Intake Manifold",
+      "source": "Assets/Pieces/M-05_IntakeManifold/fd72ab3c82cbe7904237d7072c7fb237.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 85028760,
+        "totalBytes": 85028760,
+        "meshes": 1,
+        "vertices": 858772,
+        "triangles": 1499636,
+        "sceneTriangles": 1499636,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 8838285,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 18471843,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 12240306,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.110538,
+          0.4856911,
+          0.4890941
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 45476336,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 40000,
+        "sourceHash": "b79f7e95851861f54f57b5e892631c2ebffac62b79532773ab7ae64a7fbd0a65"
+      },
+      "image": "Assets/Pieces/M-05_IntakeManifold/M-05_IntakeManifold.png",
+      "audio": "Assets/Pieces/M-05_IntakeManifold/page_15_M-05_Intake_Manifold.mp3"
+    },
+    {
+      "id": "M-06",
+      "name": "Auxiliary Pump",
+      "source": "Assets/Pieces/M-06_AuxiliaryPump/be88aa71996e274aa420fc8b5fc6c115.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 79805488,
+        "totalBytes": 79805488,
+        "meshes": 1,
+        "vertices": 850763,
+        "triangles": 1500000,
+        "sceneTriangles": 1500000,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 7421099,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 15412931,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 11745057,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.038935,
+          0.6306102,
+          1.0391433
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 45224416,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 25000,
+        "sourceHash": "6c61c4b2ee27077f07dacbe24e33cc13f15a42c97768ce31cfd705de5a1b41cb"
+      },
+      "image": "Assets/Pieces/M-06_AuxiliaryPump/M-06_AuxiliaryPump_target.jpg",
+      "audio": "Assets/Pieces/M-06_AuxiliaryPump/page_16_M-06_Auxiliary_Pump.mp3"
+    },
+    {
+      "id": "M-07",
+      "name": "Fluid Rail With Fittings",
+      "source": "Assets/Pieces/M-07_FluidRailWithFittings/849b9a6135e2a4803537c883b99928ee.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 70047444,
+        "totalBytes": 70047444,
+        "meshes": 1,
+        "vertices": 803175,
+        "triangles": 1500000,
+        "sceneTriangles": 1500000,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 5131199,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 13089836,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 8122827,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          0.661681,
+          1.1875852,
+          0.3372872
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 43701600,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 20000,
+        "sourceHash": "5665204f241d21feb821650bd9e411198a73ed3d76a3b59fde428919c6105d3e"
+      },
+      "image": "Assets/Pieces/M-07_FluidRailWithFittings/M-07_FluidRailWithFittings.png",
+      "audio": "Assets/Pieces/M-07_FluidRailWithFittings/page_16_M-07_Fluid_Rail_with_Fittings.mp3"
+    },
+    {
+      "id": "M-08",
+      "name": "Pistons",
+      "source": "Assets/Pieces/M-08_Pistons/79c8e7d19af8a77d752429245741ea27.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 87741668,
+        "totalBytes": 87741668,
+        "meshes": 1,
+        "vertices": 879140,
+        "triangles": 1499958,
+        "sceneTriangles": 1499958,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 7105259,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 18910092,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 15592354,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.039816,
+          0.6347522,
+          1.0364532
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 46131976,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 25000,
+        "sourceHash": "59ca2524c1fdbe4a276ddbc42d3a3f174885acfa9fbc8e01a240128bebfee8a2"
+      },
+      "image": "Assets/Pieces/M-08_Pistons/M-08_Pistons_target.jpg",
+      "audio": "Assets/Pieces/M-08_Pistons/page_17_M-08_Pistons.mp3"
+    },
+    {
+      "id": "M-09",
+      "name": "Connecting Rods",
+      "source": "Assets/Pieces/M-09_ConnectingRods/b796811b895501daf184af404459691c.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 74509716,
+        "totalBytes": 74509716,
+        "meshes": 1,
+        "vertices": 866015,
+        "triangles": 1498088,
+        "sceneTriangles": 1498088,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 7035759,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 14733059,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 7049375,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.133727,
+          0.1627151,
+          0.4780451
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 45689536,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 20000,
+        "sourceHash": "47c5036c194d5b63a7adfb8c1d8c0e0171a63f6b1b927432c137cf5ad1b403f0"
+      },
+      "image": "Assets/Pieces/M-09_ConnectingRods/M-09_ConnectingRods_target.jpg",
+      "audio": "Assets/Pieces/M-09_ConnectingRods/page_17_M-09_Connecting_Rods.mp3"
+    },
+    {
+      "id": "M-10",
+      "name": "Turbochargers",
+      "source": "Assets/Pieces/M-10_Turbochargers/69aacd0cfb88414ad434463256ff3402.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 79939240,
+        "totalBytes": 79939240,
+        "meshes": 1,
+        "vertices": 865026,
+        "triangles": 1500000,
+        "sceneTriangles": 1500000,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 5922109,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 16882055,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 11452253,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          0.903605,
+          0.5470162,
+          0.9394742
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 45680832,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 50000,
+        "sourceHash": "15825470881e47ba9e6799d0af6a67934b706f167a31ee4f613b00b21b331dbb"
+      },
+      "image": "Assets/Pieces/M-10_Turbochargers/M-10_Turbochargers.png",
+      "audio": "Assets/Pieces/M-10_Turbochargers/page_18_M-10_Turbochargers.mp3"
+    },
+    {
+      "id": "M-11",
+      "name": "Exhaust Manifold",
+      "source": "Assets/Pieces/M-11_ExhaustManifold/bb35803e99f9c5fc0b588c3afa6c9a88.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 84099552,
+        "totalBytes": 84099552,
+        "meshes": 1,
+        "vertices": 857279,
+        "triangles": 1498620,
+        "sceneTriangles": 1498620,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 6845975,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 17445311,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 14389911,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.090094,
+          0.4529811,
+          0.4838381
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 45416368,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 45000,
+        "sourceHash": "4004b0b8497201c7b2c374d83a1bc822315d3b244c11191d4f27afff3933acb1"
+      },
+      "image": "Assets/Pieces/M-11_ExhaustManifold/M-11_ExhaustManifold_target.jpg",
+      "audio": "Assets/Pieces/M-11_ExhaustManifold/page_18_M-11_Exhaust_Manifold.mp3"
+    },
+    {
+      "id": "M-12",
+      "name": "Intercooler",
+      "source": "Assets/Pieces/M-12_Intercooler/4f247f593acdede859acab15d129a44b.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 100239588,
+        "totalBytes": 100239588,
+        "meshes": 1,
+        "vertices": 862594,
+        "triangles": 1498866,
+        "sceneTriangles": 1498866,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 14004330,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 25413497,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 15230371,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.185582,
+          0.4362091,
+          0.4466561
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 45589400,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 30000,
+        "sourceHash": "527b0c559def11a36c4fe1ae6b749ad74d26df472f03709b13ac51f2cfc4eacc"
+      },
+      "image": "Assets/Pieces/M-12_Intercooler/M-12_Intercooler_target.jpg",
+      "audio": "Assets/Pieces/M-12_Intercooler/page_19_M-12_Intercooler.mp3"
+    },
+    {
+      "id": "M-13",
+      "name": "Radiator",
+      "source": "Assets/Pieces/M-13_Radiator/6c4561145c7f8eddc842f9cd8de5baa8.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 102738516,
+        "totalBytes": 102738516,
+        "meshes": 1,
+        "vertices": 870432,
+        "triangles": 1500000,
+        "sceneTriangles": 1500000,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 16028887,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 27350396,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 13503424,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          0.998886,
+          0.7156661,
+          0.3816621
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 45853824,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 35000,
+        "sourceHash": "1fc0d15ba528fc5996706b8ab5f7780b570596fbc1e37ab1498aea4380032266"
+      },
+      "image": "Assets/Pieces/M-13_Radiator/M-13_Radiator_target.jpg",
+      "audio": "Assets/Pieces/M-13_Radiator/page_19_M-12_Intercooler.mp3"
+    },
+    {
+      "id": "M-14",
+      "name": "Injectors",
+      "source": "Assets/Pieces/M-14_Injectors/4cf8fb71fa35235b7a59642d23589926.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 87096284,
+        "totalBytes": 87096284,
+        "meshes": 1,
+        "vertices": 908217,
+        "triangles": 1499776,
+        "sceneTriangles": 1499776,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 8739472,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 18490512,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 12804058,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.119085,
+          0.7304032,
+          0.5424811
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 47060256,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 14000,
+        "sourceHash": "bc692ed98ce7381d02183cbbaea9261f08a9fa72ad00f2b6618560c0e529589f"
+      },
+      "image": "Assets/Pieces/M-14_Injectors/M-14_Injectors.png",
+      "audio": "Assets/Pieces/M-14_Injectors/page_20_M-14_Injectors.mp3"
+    },
+    {
+      "id": "M-15",
+      "name": "Spark Plugs",
+      "source": "Assets/Pieces/M-15_SparkPlugs/bc033db8ea5ff2ad0e205cc3297e5bee.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 82938028,
+        "totalBytes": 82938028,
+        "meshes": 1,
+        "vertices": 883278,
+        "triangles": 1500000,
+        "sceneTriangles": 1500000,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 7840646,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 17434957,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 11395539,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.197029,
+          0.4051481,
+          0.4446621
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 46264896,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 14000,
+        "sourceHash": "13dc1cab714700714aecae793f3c6c674471f46b541fad8a5b9921e2f108ba99"
+      },
+      "image": "Assets/Pieces/M-15_SparkPlugs/M-15_SparkPlugs_target.jpg",
+      "audio": "Assets/Pieces/M-15_SparkPlugs/page_20_M-15_Spark_Plugs.mp3"
+    },
+    {
+      "id": "M-16",
+      "name": "Flywheel And Clutch",
+      "source": "Assets/Pieces/M-16_FlywheelAndClutch/c331e5633ce13d2cafd9ea4f434482ca.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 93299288,
+        "totalBytes": 93299288,
+        "meshes": 1,
+        "vertices": 978000,
+        "triangles": 1496676,
+        "sceneTriangles": 1496676,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 7628851,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 20000328,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 16412009,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          0.769446,
+          0.7928083,
+          1.1939293
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 49256112,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 45000,
+        "sourceHash": "93c6bfd64257b32603484f167bd07ce8dc72c0752b9459b8dd79dc67acd28e1b"
+      },
+      "image": "Assets/Pieces/M-16_FlywheelAndClutch/M-16_FlywheelAndClutch_target.jpg",
+      "audio": "Assets/Pieces/M-16_FlywheelAndClutch/page_21_M-16_Flywheel_and_Clutch.mp3"
+    },
+    {
+      "id": "M-17",
+      "name": "Gearbox",
+      "source": "Assets/Pieces/M-17_Gearbox/43a1cca8dd48ca0bc90ed13d2e43b7b5.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 90184988,
+        "totalBytes": 90184988,
+        "meshes": 1,
+        "vertices": 914010,
+        "triangles": 1499640,
+        "sceneTriangles": 1499640,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 10418875,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 21770142,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 10749981,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.111284,
+          0.5919032,
+          0.8596662
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 47244000,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 60000,
+        "sourceHash": "96cd62d20e799304819c6c1675bf878f5c4d17346363410fd5d3c1a73cc9d74c"
+      },
+      "image": "Assets/Pieces/M-17_Gearbox/M-17_Gearbox_target.jpg",
+      "audio": "Assets/Pieces/M-17_Gearbox/page_21_M-17_Gearbox.mp3"
+    },
+    {
+      "id": "V-01",
+      "name": "Front Axle",
+      "source": "Assets/Pieces/V-01_FrontAxle/double_wishbone_and_live_axle_suspension.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 86032968,
+        "totalBytes": 86032968,
+        "meshes": 66,
+        "vertices": 1885732,
+        "triangles": 2527158,
+        "sceneTriangles": 2527158,
+        "submeshes": 66,
+        "materials": 11,
+        "textures": 0,
+        "images": [],
+        "dimensions": [
+          4.2897266,
+          1.6305674,
+          5.2872797
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 66,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 85968120,
+        "rgbaMipBytes": 0,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 60000,
+        "sourceHash": "cd3ff07b664d7a977df36d31eac2d485ec2f7ece00de885efeb693099bc10c25"
+      },
+      "image": "Assets/Pieces/V-01_FrontAxle/V-01_FrontAxle.png",
+      "audio": "Assets/Pieces/V-01_FrontAxle/page_01_V-01_Front_Axle.mp3"
+    },
+    {
+      "id": "V-06",
+      "name": "Complete Wheel",
+      "source": "Assets/Pieces/V-06_CompleteWheel/scene.gltf",
+      "before": {
+        "format": "GLTF",
+        "fileBytes": 4643,
+        "totalBytes": 8422905,
+        "meshes": 1,
+        "vertices": 9507,
+        "triangles": 15591,
+        "sceneTriangles": 15591,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "textures/Chiron_wheelsShdr_baseColor.png",
+            "encoding": "png",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 2733763,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "textures/Chiron_wheelsShdr_metallicRoughness.png",
+            "encoding": "png",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 2831127,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          },
+          {
+            "name": "textures/Chiron_wheelsShdr_normal.png",
+            "encoding": "png",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 2209944,
+            "roles": [
+              "normalTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          25.591568,
+          65.2290344,
+          65.2292252
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 643428,
+        "rgbaMipBytes": 67108864,
+        "materialExtensions": [],
+        "alphaMaterials": 0,
+        "complexity": "Légère",
+        "target": 16000,
+        "sourceHash": "f391d9d6a53211787e835ee78dece645170ecea91fade20b459b7dfb9cbc6fed"
+      },
+      "image": "Assets/Pieces/V-06_CompleteWheel/V-06_CompleteWheel.png",
+      "audio": "Assets/Pieces/V-06_CompleteWheel/page_06_V-06_Complete_Wheel.mp3"
+    },
+    {
+      "id": "V-07",
+      "name": "Sport Seat",
+      "source": "Assets/Pieces/V-07_SportSeat/scene.gltf",
+      "before": {
+        "format": "GLTF",
+        "fileBytes": 5648,
+        "totalBytes": 10187021,
+        "meshes": 1,
+        "vertices": 63515,
+        "triangles": 114052,
+        "sceneTriangles": 114052,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 2,
+        "images": [
+          {
+            "name": "textures/Leather_Fabric_-_Black_70_baseColor.jpeg",
+            "encoding": "jpg",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 1551506,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "textures/Leather_Fabric_-_Black_70_metallicRoughness.png",
+            "encoding": "png",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 3196283,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          0.7892504,
+          1.0006585,
+          0.6491052
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 5433584,
+        "rgbaMipBytes": 44739243,
+        "materialExtensions": [],
+        "alphaMaterials": 0,
+        "complexity": "Moyenne",
+        "target": 45000,
+        "sourceHash": "2953082c87b77a67b6aed68a7748b3a451e87a37a42f248f3d92ed3d31560177"
+      },
+      "image": "Assets/Pieces/V-07_SportSeat/V-07_SportSeat.png",
+      "audio": "Assets/Pieces/V-07_SportSeat/page_07_V-07_Sport_Seat.mp3"
+    },
+    {
+      "id": "V-08",
+      "name": "Dashboard",
+      "source": "Assets/Pieces/V-08_Dashboard/e04b21e9c38f20f23393ad87122c8e4d.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 82856792,
+        "totalBytes": 82856792,
+        "meshes": 1,
+        "vertices": 902078,
+        "triangles": 1499374,
+        "sceneTriangles": 1499374,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 5457885,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 16301076,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 14236858,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.061492,
+          0.6351622,
+          0.8610452
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 46858984,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 50000,
+        "sourceHash": "6419462c2d6a07b2cae989f71f326cbe466d9bebc707d0632c7d124c6b5e0519"
+      },
+      "image": "Assets/Pieces/V-08_Dashboard/V-08_Dashboard.png",
+      "audio": "Assets/Pieces/V-08_Dashboard/page_07_V-08_Dashboard.mp3"
+    },
+    {
+      "id": "VehicleOverview",
+      "name": "Vehicle Overview",
+      "source": "Assets/Pieces/VehicleOverview/scene.gltf",
+      "before": {
+        "format": "GLTF",
+        "fileBytes": 47678,
+        "totalBytes": 9716770,
+        "meshes": 27,
+        "vertices": 215950,
+        "triangles": 220600,
+        "sceneTriangles": 220600,
+        "submeshes": 27,
+        "materials": 19,
+        "textures": 6,
+        "images": [
+          {
+            "name": "textures/lavoiturecsr2_badge__env_50_spec_baseColor.png",
+            "encoding": "png",
+            "width": 512,
+            "height": 512,
+            "bytes": 56338,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "textures/lavoiturecsr2_grille1__env_50_spec_baseColor.png",
+            "encoding": "png",
+            "width": 128,
+            "height": 128,
+            "bytes": 5472,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "textures/lavoiturecsr2_grille2__env_50_spec_baseColor.png",
+            "encoding": "png",
+            "width": 256,
+            "height": 256,
+            "bytes": 2968,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "textures/lavoiturecsr2_grille3__env_50_spec_baseColor.png",
+            "encoding": "png",
+            "width": 64,
+            "height": 64,
+            "bytes": 1149,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "textures/lavoiturecsr2_textured2a__spec_baseColor.png",
+            "encoding": "png",
+            "width": 32,
+            "height": 32,
+            "bytes": 96,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "textures/lavoiturecsr2_wheel__env_50_spec_baseColor.png",
+            "encoding": "png",
+            "width": 512,
+            "height": 512,
+            "bytes": 45469,
+            "roles": [
+              "baseColorTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          94.4627991,
+          54.3033981,
+          212.5272064
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 27,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 9557600,
+        "rgbaMipBytes": 3260416,
+        "materialExtensions": [],
+        "alphaMaterials": 4,
+        "complexity": "Élevée",
+        "target": 125000,
+        "sourceHash": "c131a8bcb58e0e0cb7ebda31398f76aa7a24206b1c0e86cbf9b25c82a9b3970e"
+      },
+      "image": "Assets/Pieces/VehicleOverview/VehicleOverview.png",
+      "audio": "Assets/Pieces/VehicleOverview/VehicleOverview.mp3"
+    }
+  ]
+}

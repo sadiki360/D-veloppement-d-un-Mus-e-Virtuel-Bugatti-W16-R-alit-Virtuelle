@@ -1,0 +1,202 @@
+﻿{
+  "exhibits": [
+    {
+      "id": "M-01",
+      "french": "Ensemble moteur et boîte",
+      "english": "Engine and Gearbox Assembly",
+      "category": "Mécanique W16",
+      "function": "Transforme l’énergie du moteur en effort aux roues.",
+      "description": "Cet ensemble réunit le moteur, qui produit un couple, et la boîte de vitesses, qui adapte ce couple aux besoins du véhicule. Les rapports courts facilitent le démarrage, tandis que les rapports longs permettent de rouler à vitesse élevée avec un régime moteur adapté.",
+      "interactive": true
+    },
+    {
+      "id": "M-02",
+      "french": "Bloc-moteur",
+      "english": "Engine Block",
+      "category": "Mécanique W16",
+      "function": "Supporte et aligne les principaux organes du moteur.",
+      "description": "Le bloc forme la structure principale du moteur. Il accueille les cylindres et participe au maintien du vilebrequin. Il doit résister aux efforts répétés de combustion et rester suffisamment rigide pour que les pièces mobiles conservent leur alignement malgré les variations de température.",
+      "interactive": true
+    },
+    {
+      "id": "M-03",
+      "french": "Culasse et arbres à cames",
+      "english": "Cylinder Head and Camshafts",
+      "category": "Mécanique W16",
+      "function": "Coordonne les échanges de gaz avec le mouvement des pistons.",
+      "description": "La culasse ferme la partie supérieure des cylindres et reçoit les soupapes. Les arbres à cames portent des profils qui commandent leur ouverture. La synchronisation avec le vilebrequin permet à l’air d’entrer et aux gaz brûlés de sortir au bon moment du cycle.",
+      "interactive": true
+    },
+    {
+      "id": "M-04",
+      "french": "Vilebrequin",
+      "english": "Crankshaft",
+      "category": "Mécanique W16",
+      "function": "Convertit le mouvement alternatif des pistons en rotation.",
+      "description": "Les bielles transmettent au vilebrequin les efforts produits par les pistons. Ses manetons sont décalés par rapport à l’axe de rotation, ce qui transforme leur mouvement de va-et-vient en couple. Les contrepoids contribuent à équilibrer les masses en mouvement et à limiter les vibrations.",
+      "interactive": true
+    },
+    {
+      "id": "M-05",
+      "french": "Collecteur d’admission",
+      "english": "Intake Manifold",
+      "category": "Mécanique W16",
+      "function": "Distribue l’air d’admission aux différents cylindres.",
+      "description": "Le collecteur reçoit l’air d’admission et le répartit entre les conduits qui alimentent les cylindres. La forme et la longueur de ces conduits influencent les pertes de charge et la régularité du remplissage. Une répartition homogène aide les cylindres à travailler dans des conditions comparables.",
+      "interactive": true
+    },
+    {
+      "id": "M-06",
+      "french": "Pompe auxiliaire",
+      "english": "Auxiliary Pump",
+      "category": "Mécanique W16",
+      "function": "Assure la circulation d’un fluide dans un circuit auxiliaire.",
+      "description": "Une pompe auxiliaire fournit un débit à un circuit qui doit fonctionner selon ses propres besoins. Selon l’application, elle peut servir à la lubrification, au refroidissement ou à un autre service du véhicule. L’identification du circuit précis de cette pièce nécessite sa documentation.",
+      "interactive": true
+    },
+    {
+      "id": "M-07",
+      "french": "Rampe de fluide et raccords",
+      "english": "Fluid Rail with Fittings",
+      "category": "Mécanique W16",
+      "function": "Achemine un fluide vers plusieurs points de raccordement.",
+      "description": "Une rampe regroupe plusieurs sorties autour d’un conduit commun. Les raccords permettent de brancher des conduites et d’assurer leur étanchéité. Cette disposition simplifie l’alimentation de plusieurs organes et leur entretien. Le fluide distribué dépend du circuit auquel appartient la pièce.",
+      "interactive": true
+    },
+    {
+      "id": "M-08",
+      "french": "Pistons",
+      "english": "Pistons",
+      "category": "Mécanique W16",
+      "function": "Transmettent aux bielles la poussée exercée par les gaz.",
+      "description": "Un piston coulisse dans un cylindre. Sous l’effet de la pression des gaz, il transmet un effort à la bielle par son axe. Les segments participent à l’étanchéité et au contrôle de l’huile, deux conditions importantes pour limiter les pertes et l’usure.",
+      "interactive": true
+    },
+    {
+      "id": "M-09",
+      "french": "Bielles",
+      "english": "Connecting Rods",
+      "category": "Mécanique W16",
+      "function": "Relient les pistons aux manetons du vilebrequin.",
+      "description": "Une bielle relie l’axe du piston à un maneton du vilebrequin. Ses articulations permettent de transmettre des efforts tout en changeant continuellement d’angle. Elle subit des charges alternées de traction et de compression, d’où l’importance de sa résistance et de la maîtrise de sa masse.",
+      "interactive": true
+    },
+    {
+      "id": "M-10",
+      "french": "Turbocompresseurs",
+      "english": "Turbochargers",
+      "category": "Mécanique W16",
+      "function": "Utilisent l’énergie de l’échappement pour comprimer l’air d’admission.",
+      "description": "Les gaz d’échappement entraînent une turbine reliée à un compresseur. Ce dernier augmente la pression de l’air admis, ce qui permet de faire entrer davantage d’air dans les cylindres. La compression élève aussi la température de l’air, d’où l’intérêt d’un échangeur en aval.",
+      "interactive": true
+    },
+    {
+      "id": "M-11",
+      "french": "Collecteur d’échappement",
+      "english": "Exhaust Manifold",
+      "category": "Mécanique W16",
+      "function": "Regroupe et dirige les gaz qui quittent les cylindres.",
+      "description": "Le collecteur rassemble les gaz brûlés issus de plusieurs cylindres et les dirige vers le circuit d’échappement. Sur un moteur suralimenté, il peut les acheminer vers une turbine. Ses conduits doivent supporter des températures élevées et des variations de pression répétées.",
+      "interactive": true
+    },
+    {
+      "id": "M-12",
+      "french": "Échangeur de suralimentation",
+      "english": "Intercooler",
+      "category": "Mécanique W16",
+      "function": "Refroidit l’air comprimé avant son admission dans le moteur.",
+      "description": "La compression chauffe l’air d’admission. L’échangeur transfère une partie de cette chaleur à un autre flux, par exemple de l’air ambiant ou un liquide de refroidissement. L’air refroidi est plus dense à pression égale, ce qui aide à maintenir un remplissage efficace des cylindres.",
+      "interactive": true
+    },
+    {
+      "id": "M-13",
+      "french": "Radiateur",
+      "english": "Radiator",
+      "category": "Mécanique W16",
+      "function": "Évacue vers l’air la chaleur transportée par un liquide.",
+      "description": "Un radiateur fait circuler un liquide chaud dans des conduits entourés d’ailettes. L’air qui traverse ces ailettes emporte une partie de la chaleur. Ce mécanisme contribue à maintenir la température du circuit dans sa plage utile, notamment lorsque le véhicule fournit un effort prolongé.",
+      "interactive": true
+    },
+    {
+      "id": "M-14",
+      "french": "Injecteurs",
+      "english": "Injectors",
+      "category": "Mécanique W16",
+      "function": "Dosent et délivrent le carburant au moment voulu.",
+      "description": "Un injecteur est une valve commandée qui libère une quantité déterminée de carburant. Son ouverture et la qualité de la pulvérisation influencent le mélange et la combustion. Selon l’architecture du moteur, le carburant peut être injecté dans un conduit d’admission ou directement dans le cylindre.",
+      "interactive": true
+    },
+    {
+      "id": "M-15",
+      "french": "Bougies d’allumage",
+      "english": "Spark Plugs",
+      "category": "Mécanique W16",
+      "function": "Déclenchent la combustion par une étincelle.",
+      "description": "Dans un moteur à allumage commandé, la bougie crée une étincelle entre ses électrodes. Cette étincelle déclenche la combustion du mélange au moment choisi par le système d’allumage. La bougie doit rester fiable malgré la pression, la chaleur et les dépôts qui se forment dans la chambre.",
+      "interactive": true
+    },
+    {
+      "id": "M-16",
+      "french": "Volant moteur et embrayage",
+      "english": "Flywheel and Clutch",
+      "category": "Mécanique W16",
+      "function": "Régularisent la rotation et transmettent le couple vers la boîte.",
+      "description": "Le volant moteur ajoute de l’inertie à la rotation du vilebrequin et aide à lisser les variations de régime. Un embrayage permet de transmettre ou d’interrompre progressivement le couple entre le moteur et la transmission. La disposition exacte dépend de l’architecture de la boîte.",
+      "interactive": true
+    },
+    {
+      "id": "M-17",
+      "french": "Boîte de vitesses",
+      "english": "Gearbox",
+      "category": "Mécanique W16",
+      "function": "Adapte la vitesse de rotation et le couple transmis.",
+      "description": "La boîte de vitesses offre plusieurs rapports entre le moteur et les roues. Un rapport court favorise l’effort aux roues, tandis qu’un rapport long réduit le régime moteur à vitesse donnée. L’étagement des rapports permet de choisir un compromis adapté à chaque situation de conduite.",
+      "interactive": true
+    },
+    {
+      "id": "V-01",
+      "french": "Essieu avant",
+      "english": "Front Axle",
+      "category": "Automobile",
+      "function": "Participe au guidage des roues avant et à la tenue de route.",
+      "description": "L’ensemble avant relie les roues à la structure du véhicule par des éléments de suspension et de direction. Il guide leur mouvement lorsque le véhicule tourne ou franchit une irrégularité. Sa géométrie contribue au maintien du contact des pneus avec la route sous charge.",
+      "interactive": true
+    },
+    {
+      "id": "V-06",
+      "french": "Roue complète",
+      "english": "Complete Wheel",
+      "category": "Automobile",
+      "function": "Transmet à la route les efforts de freinage et de guidage.",
+      "description": "La roue complète associe une jante et un pneu. La jante supporte le pneu et transmet les efforts au moyeu. Le pneu forme la surface de contact avec la route, ce qui influence l’adhérence, le freinage et le confort sur les irrégularités.",
+      "interactive": true
+    },
+    {
+      "id": "V-07",
+      "french": "Siège sport",
+      "english": "Sport Seat",
+      "category": "Automobile",
+      "function": "Maintient l’occupant dans une position de conduite stable.",
+      "description": "Un siège sport soutient le corps tout en limitant ses déplacements latéraux lors des virages. Son assise et son dossier aident à maintenir une position stable vis-à-vis du volant et des commandes. Le confort, la visibilité et le maintien dépendent aussi des réglages et de la morphologie de l’occupant.",
+      "interactive": true
+    },
+    {
+      "id": "V-08",
+      "french": "Tableau de bord",
+      "english": "Dashboard",
+      "category": "Automobile",
+      "function": "Rassemble les informations et commandes utiles au conducteur.",
+      "description": "Le tableau de bord place les principales informations dans le champ de vision du conducteur et regroupe des commandes accessibles depuis le siège. Sa forme influence la lisibilité, l’ergonomie et la visibilité vers l’extérieur. Il participe également à l’intégration des équipements dans l’habitacle.",
+      "interactive": true
+    },
+    {
+      "id": "VehicleOverview",
+      "french": "Véhicule complet",
+      "english": "Vehicle Overview",
+      "category": "Accueil",
+      "function": "Relie les organes présentés aux fonctions du véhicule entier.",
+      "description": "Cette vue d’ensemble permet de situer les pièces exposées dans le véhicule. Repérez l’habitacle, les roues et les volumes de la carrosserie, puis comparez-les aux organes du moteur et de la transmission présentés dans le musée. Chaque ensemble remplit une fonction dans le système global.",
+      "interactive": false
+    }
+  ]
+}

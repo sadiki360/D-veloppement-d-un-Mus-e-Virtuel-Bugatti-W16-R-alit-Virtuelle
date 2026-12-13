@@ -1,0 +1,576 @@
+{
+    "models": [
+        {
+            "id": "M-01",
+            "sourceTriangles": 1498118,
+            "sourceVertices": 910702,
+            "sourceSubmeshes": 1,
+            "sourceMaterials": 1,
+            "sourceLoaded": true,
+            "optimizedTriangles": 119475,
+            "optimizedVertices": 126861,
+            "optimizedSubmeshes": 1,
+            "optimizedMaterials": 1,
+            "optimizedLoaded": true,
+            "sourceSize": {
+                "x": 0.6634730100631714,
+                "y": 1.0397292375564576,
+                "z": 0.5513561367988586
+            },
+            "optimizedSize": {
+                "x": 0.6634730100631714,
+                "y": 1.0397292375564576,
+                "z": 0.5513561367988586
+            },
+            "uv0": true,
+            "normals": true,
+            "prefabValid": true
+        },
+        {
+            "id": "M-02",
+            "sourceTriangles": 1493760,
+            "sourceVertices": 906533,
+            "sourceSubmeshes": 1,
+            "sourceMaterials": 1,
+            "sourceLoaded": true,
+            "optimizedTriangles": 59326,
+            "optimizedVertices": 80989,
+            "optimizedSubmeshes": 1,
+            "optimizedMaterials": 1,
+            "optimizedLoaded": true,
+            "sourceSize": {
+                "x": 0.8335660099983215,
+                "y": 1.0087202787399293,
+                "z": 0.47462111711502077
+            },
+            "optimizedSize": {
+                "x": 0.8335660099983215,
+                "y": 1.0087202787399293,
+                "z": 0.47462111711502077
+            },
+            "uv0": true,
+            "normals": true,
+            "prefabValid": true
+        },
+        {
+            "id": "M-03",
+            "sourceTriangles": 1500000,
+            "sourceVertices": 931757,
+            "sourceSubmeshes": 1,
+            "sourceMaterials": 1,
+            "sourceLoaded": true,
+            "optimizedTriangles": 55604,
+            "optimizedVertices": 77452,
+            "optimizedSubmeshes": 1,
+            "optimizedMaterials": 1,
+            "optimizedLoaded": true,
+            "sourceSize": {
+                "x": 1.1512510776519776,
+                "y": 0.41574206948280337,
+                "z": 0.5692601203918457
+            },
+            "optimizedSize": {
+                "x": 1.1512510776519776,
+                "y": 0.41574206948280337,
+                "z": 0.5692601203918457
+            },
+            "uv0": true,
+            "normals": true,
+            "prefabValid": true
+        },
+        {
+            "id": "M-04",
+            "sourceTriangles": 1500000,
+            "sourceVertices": 860830,
+            "sourceSubmeshes": 1,
+            "sourceMaterials": 1,
+            "sourceLoaded": true,
+            "optimizedTriangles": 30109,
+            "optimizedVertices": 40324,
+            "optimizedSubmeshes": 1,
+            "optimizedMaterials": 1,
+            "optimizedLoaded": true,
+            "sourceSize": {
+                "x": 1.1994630098342896,
+                "y": 0.2101750522851944,
+                "z": 0.2138010412454605
+            },
+            "optimizedSize": {
+                "x": 1.1994630098342896,
+                "y": 0.2101750522851944,
+                "z": 0.2138010412454605
+            },
+            "uv0": true,
+            "normals": true,
+            "prefabValid": true
+        },
+        {
+            "id": "M-05",
+            "sourceTriangles": 1499636,
+            "sourceVertices": 858772,
+            "sourceSubmeshes": 1,
+            "sourceMaterials": 1,
+            "sourceLoaded": true,
+            "optimizedTriangles": 40663,
+            "optimizedVertices": 42573,
+            "optimizedSubmeshes": 1,
+            "optimizedMaterials": 1,
+            "optimizedLoaded": true,
+            "sourceSize": {
+                "x": 1.1105380058288575,
+                "y": 0.4890941083431244,
+                "z": 0.4856911301612854
+            },
+            "optimizedSize": {
+                "x": 1.1105380058288575,
+                "y": 0.4890941083431244,
+                "z": 0.4856911301612854
+            },
+            "uv0": true,
+            "normals": true,
+            "prefabValid": true
+        },
+        {
+            "id": "M-06",
+            "sourceTriangles": 1500000,
+            "sourceVertices": 850763,
+            "sourceSubmeshes": 1,
+            "sourceMaterials": 1,
+            "sourceLoaded": true,
+            "optimizedTriangles": 25272,
+            "optimizedVertices": 33645,
+            "optimizedSubmeshes": 1,
+            "optimizedMaterials": 1,
+            "optimizedLoaded": true,
+            "sourceSize": {
+                "x": 1.0389349460601807,
+                "y": 1.0391433238983155,
+                "z": 0.6306101679801941
+            },
+            "optimizedSize": {
+                "x": 1.0389349460601807,
+                "y": 1.0391433238983155,
+                "z": 0.6306101679801941
+            },
+            "uv0": true,
+            "normals": true,
+            "prefabValid": true
+        },
+        {
+            "id": "M-07",
+            "sourceTriangles": 1500000,
+            "sourceVertices": 803175,
+            "sourceSubmeshes": 1,
+            "sourceMaterials": 1,
+            "sourceLoaded": true,
+            "optimizedTriangles": 19833,
+            "optimizedVertices": 22767,
+            "optimizedSubmeshes": 1,
+            "optimizedMaterials": 1,
+            "optimizedLoaded": true,
+            "sourceSize": {
+                "x": 0.6616809964179993,
+                "y": 0.3372870981693268,
+                "z": 1.1875852346420289
+            },
+            "optimizedSize": {
+                "x": 0.6616809964179993,
+                "y": 0.3372870981693268,
+                "z": 1.1875852346420289
+            },
+            "uv0": true,
+            "normals": true,
+            "prefabValid": true
+        },
+        {
+            "id": "M-08",
+            "sourceTriangles": 1499958,
+            "sourceVertices": 879140,
+            "sourceSubmeshes": 1,
+            "sourceMaterials": 1,
+            "sourceLoaded": true,
+            "optimizedTriangles": 25139,
+            "optimizedVertices": 31135,
+            "optimizedSubmeshes": 1,
+            "optimizedMaterials": 1,
+            "optimizedLoaded": true,
+            "sourceSize": {
+                "x": 1.039815902709961,
+                "y": 1.0364532470703126,
+                "z": 0.6347521543502808
+            },
+            "optimizedSize": {
+                "x": 1.039815902709961,
+                "y": 1.0364532470703126,
+                "z": 0.6347521543502808
+            },
+            "uv0": true,
+            "normals": true,
+            "prefabValid": true
+        },
+        {
+            "id": "M-09",
+            "sourceTriangles": 1498088,
+            "sourceVertices": 866015,
+            "sourceSubmeshes": 1,
+            "sourceMaterials": 1,
+            "sourceLoaded": true,
+            "optimizedTriangles": 20091,
+            "optimizedVertices": 26991,
+            "optimizedSubmeshes": 1,
+            "optimizedMaterials": 1,
+            "optimizedLoaded": true,
+            "sourceSize": {
+                "x": 1.133726954460144,
+                "y": 0.47804510593414309,
+                "z": 0.16271504759788514
+            },
+            "optimizedSize": {
+                "x": 1.133726954460144,
+                "y": 0.47804510593414309,
+                "z": 0.16271504759788514
+            },
+            "uv0": true,
+            "normals": true,
+            "prefabValid": true
+        },
+        {
+            "id": "M-10",
+            "sourceTriangles": 1500000,
+            "sourceVertices": 865026,
+            "sourceSubmeshes": 1,
+            "sourceMaterials": 1,
+            "sourceLoaded": true,
+            "optimizedTriangles": 50270,
+            "optimizedVertices": 58919,
+            "optimizedSubmeshes": 1,
+            "optimizedMaterials": 1,
+            "optimizedLoaded": true,
+            "sourceSize": {
+                "x": 0.9036049842834473,
+                "y": 0.9394742250442505,
+                "z": 0.5470161437988281
+            },
+            "optimizedSize": {
+                "x": 0.9036049842834473,
+                "y": 0.9394742250442505,
+                "z": 0.5470161437988281
+            },
+            "uv0": true,
+            "normals": true,
+            "prefabValid": true
+        },
+        {
+            "id": "M-11",
+            "sourceTriangles": 1498620,
+            "sourceVertices": 857279,
+            "sourceSubmeshes": 1,
+            "sourceMaterials": 1,
+            "sourceLoaded": true,
+            "optimizedTriangles": 45427,
+            "optimizedVertices": 53864,
+            "optimizedSubmeshes": 1,
+            "optimizedMaterials": 1,
+            "optimizedLoaded": true,
+            "sourceSize": {
+                "x": 1.090093970298767,
+                "y": 0.48383814096450808,
+                "z": 0.4529811143875122
+            },
+            "optimizedSize": {
+                "x": 1.090093970298767,
+                "y": 0.48383814096450808,
+                "z": 0.4529811143875122
+            },
+            "uv0": true,
+            "normals": true,
+            "prefabValid": true
+        },
+        {
+            "id": "M-12",
+            "sourceTriangles": 1498866,
+            "sourceVertices": 862594,
+            "sourceSubmeshes": 1,
+            "sourceMaterials": 1,
+            "sourceLoaded": true,
+            "optimizedTriangles": 30445,
+            "optimizedVertices": 42086,
+            "optimizedSubmeshes": 1,
+            "optimizedMaterials": 1,
+            "optimizedLoaded": true,
+            "sourceSize": {
+                "x": 1.185581922531128,
+                "y": 0.44665610790252688,
+                "z": 0.4362090826034546
+            },
+            "optimizedSize": {
+                "x": 1.185581922531128,
+                "y": 0.44665610790252688,
+                "z": 0.4362090826034546
+            },
+            "uv0": true,
+            "normals": true,
+            "prefabValid": true
+        },
+        {
+            "id": "M-13",
+            "sourceTriangles": 1500000,
+            "sourceVertices": 870432,
+            "sourceSubmeshes": 1,
+            "sourceMaterials": 1,
+            "sourceLoaded": true,
+            "optimizedTriangles": 34995,
+            "optimizedVertices": 46441,
+            "optimizedSubmeshes": 1,
+            "optimizedMaterials": 1,
+            "optimizedLoaded": true,
+            "sourceSize": {
+                "x": 0.998885989189148,
+                "y": 0.3816621005535126,
+                "z": 0.7156661748886108
+            },
+            "optimizedSize": {
+                "x": 0.998885989189148,
+                "y": 0.3816621005535126,
+                "z": 0.7156661748886108
+            },
+            "uv0": true,
+            "normals": true,
+            "prefabValid": true
+        },
+        {
+            "id": "M-14",
+            "sourceTriangles": 1499776,
+            "sourceVertices": 908217,
+            "sourceSubmeshes": 1,
+            "sourceMaterials": 1,
+            "sourceLoaded": true,
+            "optimizedTriangles": 13951,
+            "optimizedVertices": 20652,
+            "optimizedSubmeshes": 1,
+            "optimizedMaterials": 1,
+            "optimizedLoaded": true,
+            "sourceSize": {
+                "x": 1.1190850734710694,
+                "y": 0.5424810647964478,
+                "z": 0.7304031848907471
+            },
+            "optimizedSize": {
+                "x": 1.1190850734710694,
+                "y": 0.5424810647964478,
+                "z": 0.7304031848907471
+            },
+            "uv0": true,
+            "normals": true,
+            "prefabValid": true
+        },
+        {
+            "id": "M-15",
+            "sourceTriangles": 1500000,
+            "sourceVertices": 883278,
+            "sourceSubmeshes": 1,
+            "sourceMaterials": 1,
+            "sourceLoaded": true,
+            "optimizedTriangles": 14102,
+            "optimizedVertices": 19288,
+            "optimizedSubmeshes": 1,
+            "optimizedMaterials": 1,
+            "optimizedLoaded": true,
+            "sourceSize": {
+                "x": 1.1970289945602418,
+                "y": 0.4446621239185333,
+                "z": 0.40514808893203738
+            },
+            "optimizedSize": {
+                "x": 1.1970289945602418,
+                "y": 0.4446621239185333,
+                "z": 0.40514808893203738
+            },
+            "uv0": true,
+            "normals": true,
+            "prefabValid": true
+        },
+        {
+            "id": "M-16",
+            "sourceTriangles": 1496676,
+            "sourceVertices": 978000,
+            "sourceSubmeshes": 1,
+            "sourceMaterials": 1,
+            "sourceLoaded": true,
+            "optimizedTriangles": 45706,
+            "optimizedVertices": 63251,
+            "optimizedSubmeshes": 1,
+            "optimizedMaterials": 1,
+            "optimizedLoaded": true,
+            "sourceSize": {
+                "x": 0.7694460153579712,
+                "y": 1.1939291954040528,
+                "z": 0.7928081750869751
+            },
+            "optimizedSize": {
+                "x": 0.7694460153579712,
+                "y": 1.1939291954040528,
+                "z": 0.7928081750869751
+            },
+            "uv0": true,
+            "normals": true,
+            "prefabValid": true
+        },
+        {
+            "id": "M-17",
+            "sourceTriangles": 1499640,
+            "sourceVertices": 914010,
+            "sourceSubmeshes": 1,
+            "sourceMaterials": 1,
+            "sourceLoaded": true,
+            "optimizedTriangles": 61077,
+            "optimizedVertices": 76239,
+            "optimizedSubmeshes": 1,
+            "optimizedMaterials": 1,
+            "optimizedLoaded": true,
+            "sourceSize": {
+                "x": 1.1112840175628663,
+                "y": 0.8596662282943726,
+                "z": 0.5919030904769898
+            },
+            "optimizedSize": {
+                "x": 1.1112840175628663,
+                "y": 0.8596662282943726,
+                "z": 0.5919030904769898
+            },
+            "uv0": true,
+            "normals": true,
+            "prefabValid": true
+        },
+        {
+            "id": "V-01",
+            "sourceTriangles": 2527158,
+            "sourceVertices": 1885732,
+            "sourceSubmeshes": 66,
+            "sourceMaterials": 11,
+            "sourceLoaded": true,
+            "optimizedTriangles": 59890,
+            "optimizedVertices": 104727,
+            "optimizedSubmeshes": 66,
+            "optimizedMaterials": 11,
+            "optimizedLoaded": true,
+            "sourceSize": {
+                "x": 4.289726734161377,
+                "y": 5.287281513214111,
+                "z": 1.630568265914917
+            },
+            "optimizedSize": {
+                "x": 4.289726257324219,
+                "y": 5.287281513214111,
+                "z": 1.630568265914917
+            },
+            "uv0": false,
+            "normals": true,
+            "prefabValid": true
+        },
+        {
+            "id": "V-06",
+            "sourceTriangles": 15591,
+            "sourceVertices": 9507,
+            "sourceSubmeshes": 1,
+            "sourceMaterials": 1,
+            "sourceLoaded": true,
+            "optimizedTriangles": 15591,
+            "optimizedVertices": 9507,
+            "optimizedSubmeshes": 1,
+            "optimizedMaterials": 1,
+            "optimizedLoaded": true,
+            "sourceSize": {
+                "x": 25.591567993164064,
+                "y": 65.22925567626953,
+                "z": 65.22906494140625
+            },
+            "optimizedSize": {
+                "x": 25.591567993164064,
+                "y": 65.22925567626953,
+                "z": 65.22906494140625
+            },
+            "uv0": true,
+            "normals": true,
+            "prefabValid": true
+        },
+        {
+            "id": "V-07",
+            "sourceTriangles": 114052,
+            "sourceVertices": 63515,
+            "sourceSubmeshes": 1,
+            "sourceMaterials": 1,
+            "sourceLoaded": true,
+            "optimizedTriangles": 44914,
+            "optimizedVertices": 38427,
+            "optimizedSubmeshes": 1,
+            "optimizedMaterials": 1,
+            "optimizedLoaded": true,
+            "sourceSize": {
+                "x": 0.789250373840332,
+                "y": 0.6491057276725769,
+                "z": 1.0006589889526368
+            },
+            "optimizedSize": {
+                "x": 0.789250373840332,
+                "y": 0.6491057276725769,
+                "z": 1.0006589889526368
+            },
+            "uv0": true,
+            "normals": true,
+            "prefabValid": true
+        },
+        {
+            "id": "V-08",
+            "sourceTriangles": 1499374,
+            "sourceVertices": 902078,
+            "sourceSubmeshes": 1,
+            "sourceMaterials": 1,
+            "sourceLoaded": true,
+            "optimizedTriangles": 49542,
+            "optimizedVertices": 54401,
+            "optimizedSubmeshes": 1,
+            "optimizedMaterials": 1,
+            "optimizedLoaded": true,
+            "sourceSize": {
+                "x": 1.0614919662475587,
+                "y": 0.861045241355896,
+                "z": 0.6351621747016907
+            },
+            "optimizedSize": {
+                "x": 1.0614919662475587,
+                "y": 0.861045241355896,
+                "z": 0.6351621747016907
+            },
+            "uv0": true,
+            "normals": true,
+            "prefabValid": true
+        },
+        {
+            "id": "VehicleOverview",
+            "sourceTriangles": 220600,
+            "sourceVertices": 215950,
+            "sourceSubmeshes": 27,
+            "sourceMaterials": 19,
+            "sourceLoaded": true,
+            "optimizedTriangles": 125398,
+            "optimizedVertices": 148797,
+            "optimizedSubmeshes": 27,
+            "optimizedMaterials": 19,
+            "optimizedLoaded": true,
+            "sourceSize": {
+                "x": 94.46279907226563,
+                "y": 212.52725219726563,
+                "z": 54.30341339111328
+            },
+            "optimizedSize": {
+                "x": 94.45339965820313,
+                "y": 212.52725219726563,
+                "z": 54.30341339111328
+            },
+            "uv0": true,
+            "normals": true,
+            "prefabValid": true
+        }
+    ]
+}

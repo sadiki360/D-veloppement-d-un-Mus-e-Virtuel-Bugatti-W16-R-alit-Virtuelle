@@ -1,0 +1,214 @@
+﻿using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Numerics;
+
+// Compiled outside Unity with its bundled Roslyn and .NET runtime. All input/output is temporary.
+internal static class MeshCluster
+{
+    struct Vertex
+    {
+        public Vector3 Position;
+        public Vector3 Normal;
+        public Vector2 UV;
+    }
+
+    sealed class Result
+    {
+        public readonly List<int> Attributes = new();
+        public readonly List<int> Positions = new();
+        public readonly List<(int A, int B, int C)> Faces = new();
+    }
+
+    static Result Cluster(Vertex[] vertices, (int A, int B, int C)[] faces, Vector3 minimum,
+        Vector3 maximum, float width)
+    {
+        var spatial = new Dictionary<(int, int, int), (int Index, float Score)>();
+        var features = new Dictionary<(int, int, int, int, int, int, int, int), int>();
+        var cells = new (int, int, int)[vertices.Length];
+        var mapping = new int[vertices.Length];
+        var result = new Result();
+
+        for (var i = 0; i < vertices.Length; i++)
+        {
+            var vertex = vertices[i];
+            var voxel = (vertex.Position - minimum) / width;
+            var cell = ((int)voxel.X, (int)voxel.Y, (int)voxel.Z);
+            var offset = voxel - new Vector3(cell.Item1 + .5f, cell.Item2 + .5f, cell.Item3 + .5f);
+            var score = offset.LengthSquared();
+
+            // Favor positions on the original bounds when choosing a representative.
+            for (var axis = 0; axis < 3; axis++)
+            {
+                if (Axis(maximum, axis) > Axis(minimum, axis) &&
+                    (Axis(vertex.Position, axis) == Axis(maximum, axis) ||
+                     Axis(vertex.Position, axis) == Axis(minimum, axis)))
+                {
+                    score -= 1f;
+                    break;
+                }
+            }
+
+            if (!spatial.TryGetValue(cell, out var best) || score < best.Score)
+                spatial[cell] = (i, score);
+
+            // Share positions across the attribute splits. UV and normals retain original samples.
+            var key = (cell.Item1, cell.Item2, cell.Item3, Bin(vertex.Normal.X, 2),
+                Bin(vertex.Normal.Y, 2), Bin(vertex.Normal.Z, 2), Bin(vertex.UV.X, 16), Bin(vertex.UV.Y, 16));
+            if (!features.TryGetValue(key, out var group))
+            {
+                group = result.Attributes.Count;
+                features.Add(key, group);
+                result.Attributes.Add(i);
+                cells[i] = cell;
+            }
+            mapping[i] = group;
+        }
+
+        foreach (var index in result.Attributes)
+            result.Positions.Add(spatial[cells[index]].Index);
+
+        var seen = new HashSet<(int, int, int)>();
+        var epsilon = width * width * width * width * 1e-12f;
+        foreach (var face in faces)
+        {
+            var a = mapping[face.A];
+            var b = mapping[face.B];
+            var c = mapping[face.C];
+            var p = vertices[result.Positions[a]].Position;
+            var q = vertices[result.Positions[b]].Position;
+            var r = vertices[result.Positions[c]].Position;
+            if (Vector3.Cross(q - p, r - p).LengthSquared() <= epsilon)
+                continue;
+            var canonical = a <= b && a <= c ? (a, b, c) : b <= c ? (b, c, a) : (c, a, b);
+            if (seen.Add(canonical))
+                result.Faces.Add((a, b, c));
+        }
+        return result;
+    }
+
+    static float Axis(Vector3 value, int axis) => axis == 0 ? value.X : axis == 1 ? value.Y : value.Z;
+    static int Bin(float value, float scale) => (int)MathF.Floor(value * scale);
+
+    static Result Reduce(Vertex[] vertices, (int, int, int)[] faces, int target)
+    {
+        var min = vertices[0].Position;
+        var max = min;
+        foreach (var vertex in vertices)
+        {
+            min = Vector3.Min(min, vertex.Position);
+            max = Vector3.Max(max, vertex.Position);
+        }
+        var size = max - min;
+        var extent = MathF.Max(size.X, MathF.Max(size.Y, size.Z));
+        if (!(extent > 0))
+            throw new InvalidDataException("Primitive has empty dimensions.");
+
+        // Seek the finest useful result near the requested budget.
+        var lower = extent / 4096;
+        var upper = extent / 3;
+        var bestError = double.PositiveInfinity;
+        Result best = null;
+        for (var attempt = 0; attempt < 11; attempt++)
+        {
+            var width = MathF.Sqrt(lower * upper);
+            var candidate = Cluster(vertices, faces, min, max, width);
+            var count = candidate.Faces.Count;
+            if (count > target)
+                lower = width;
+            else
+                upper = width;
+            if (count == 0 || count >= faces.Length)
+                continue;
+            var error = Math.Abs(Math.Log((double)count / target));
+            if (error < bestError)
+            {
+                best = candidate;
+                bestError = error;
+            }
+            if (error < .018)
+                break;
+        }
+        return best ?? throw new InvalidDataException("Clustering did not produce a usable reduction.");
+    }
+
+    static void Write(string path, Result mesh)
+    {
+        var mapping = new int[mesh.Attributes.Count];
+        Array.Fill(mapping, -1);
+        var live = new List<int>();
+        foreach (var (a, b, c) in mesh.Faces)
+        {
+            Assign(a);
+            Assign(b);
+            Assign(c);
+        }
+        using var output = new BinaryWriter(File.Create(path));
+        output.Write(live.Count);
+        output.Write(mesh.Faces.Count);
+        foreach (var index in live)
+            output.Write(mesh.Attributes[index]);
+        foreach (var index in live)
+            output.Write(mesh.Positions[index]);
+        foreach (var (a, b, c) in mesh.Faces)
+        {
+            output.Write(mapping[a]);
+            output.Write(mapping[b]);
+            output.Write(mapping[c]);
+        }
+
+        void Assign(int index)
+        {
+            if (mapping[index] >= 0)
+                return;
+            mapping[index] = live.Count;
+            live.Add(index);
+        }
+    }
+
+    static Vector3 ReadVector(BinaryReader input) => new(input.ReadSingle(), input.ReadSingle(), input.ReadSingle());
+    static int ReadIndex(BinaryReader input, int size)
+    {
+        var index = input.ReadInt32();
+        if ((uint)index >= size)
+            throw new InvalidDataException("Out-of-range triangle index.");
+        return index;
+    }
+
+    public static int Main(string[] args)
+    {
+        try
+        {
+            if (args.Length != 3 || !int.TryParse(args[2], out var target) || target < 1)
+                throw new ArgumentException("Usage: MeshCluster input.bin output.bin triangle-budget");
+            using var input = new BinaryReader(File.OpenRead(args[0]));
+            var vertices = new Vertex[input.ReadInt32()];
+            var faces = new (int, int, int)[input.ReadInt32()];
+            if (vertices.Length < 3 || faces.Length == 0)
+                throw new InvalidDataException("Empty primitive.");
+            for (var i = 0; i < vertices.Length; i++)
+            {
+                vertices[i].Position = ReadVector(input);
+                vertices[i].Normal = ReadVector(input);
+                vertices[i].UV = new Vector2(input.ReadSingle(), input.ReadSingle());
+                if (!float.IsFinite(vertices[i].Position.LengthSquared()) ||
+                    !float.IsFinite(vertices[i].Normal.LengthSquared()) ||
+                    !float.IsFinite(vertices[i].UV.LengthSquared()))
+                    throw new InvalidDataException("Invalid vertex attributes.");
+            }
+            for (var i = 0; i < faces.Length; i++)
+                faces[i] = (ReadIndex(input, vertices.Length), ReadIndex(input, vertices.Length),
+                    ReadIndex(input, vertices.Length));
+            var result = Reduce(vertices, faces, target);
+            Write(args[1], result);
+            Console.WriteLine($"{faces.Length} -> {result.Faces.Count}");
+            return 0;
+        }
+        catch (Exception error)
+        {
+            Console.Error.WriteLine(error.Message);
+            return 1;
+        }
+    }
+}
+

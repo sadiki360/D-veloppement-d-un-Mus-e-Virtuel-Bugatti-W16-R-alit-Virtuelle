@@ -1,0 +1,4064 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "M-01",
+      "name": "Engine And Gearbox Assembly",
+      "source": "Assets/Pieces/M-01_EngineAndGearboxAssembly/5e5f90823368baa9cc53af5b3d62930e.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 90138952,
+        "totalBytes": 90138952,
+        "meshes": 1,
+        "vertices": 910702,
+        "triangles": 1498118,
+        "sceneTriangles": 1498118,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 5751062,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 21279290,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 15986729,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          0.663473,
+          0.5513562,
+          1.0397292
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 47119880,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 120000,
+        "sourceHash": "ef17d6e590522a0789ddc8cb10da71af1a09d6deb7e8ec2b14b7c9056e6f0255"
+      },
+      "image": "Assets/Pieces/M-01_EngineAndGearboxAssembly/M-01_EngineAndGearboxAssembly.png",
+      "audio": "Assets/Pieces/M-01_EngineAndGearboxAssembly/page_13_M-01_Engine_and_Gearbox_Assembly.mp3",
+      "optimizedModel": "Assets/Optimized/Models/M-01.glb",
+      "optimizedPrefab": "Assets/Optimized/Prefabs/M-01.prefab",
+      "optimizedTriangles": 119475,
+      "reductionPercent": 92.02,
+      "dimensions": [
+        0.663473,
+        0.5513562,
+        1.0397292
+      ],
+      "sourceTriangles": 1498118,
+      "variants": [
+        {
+          "lod": 0,
+          "path": "Assets/Optimized/Models/M-01.glb",
+          "budget": 120000,
+          "bytes": 5495112,
+          "sha256": "e1c2a20382f7eb2fed0699b02b67e3c6627b58a98d6036659d9c69e13837c9c4",
+          "dimensions": [
+            0.663473,
+            0.5513562,
+            1.0397292
+          ],
+          "vertices": 126861,
+          "triangles": 119475,
+          "geometryBytes": 5493252,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 1,
+          "path": "Assets/Optimized/Meshes/M-01-LOD1.glb",
+          "budget": 54000,
+          "bytes": 2891516,
+          "sha256": "0d1487c415f284cbdf27a44605c3587780fa03d09015ae8a3dc04e1e027dc43b",
+          "dimensions": [
+            0.663473,
+            0.5513562,
+            1.0397292
+          ],
+          "vertices": 69782,
+          "triangles": 54720,
+          "geometryBytes": 2889664,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 2,
+          "path": "Assets/Optimized/Meshes/M-01-LOD2.glb",
+          "budget": 21600,
+          "bytes": 1182292,
+          "sha256": "2ad8e3e68806930e06931f281bb40804f68ce501cbaaa4237538855f958d69fb",
+          "dimensions": [
+            0.663473,
+            0.5513562,
+            1.0397292
+          ],
+          "vertices": 32855,
+          "triangles": 21514,
+          "geometryBytes": 1180444,
+          "dimensionDrift": 0.0
+        }
+      ],
+      "textureVariants": [
+        {
+          "path": "Assets/Optimized/Textures/0b7f96c6922bc4f4c586bbbe-normal.png",
+          "width": 2048,
+          "height": 2048,
+          "maxSize": 2048,
+          "srgb": false,
+          "normal": true,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 2532746,
+          "sha256": "d9009c234ab4df819a9113f546d1b2f1fd0cb742349c96c6d37fb7af075b510f",
+          "roles": [
+            "normalTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/eef9630513c101503b86abe2-srgb.png",
+          "width": 2048,
+          "height": 2048,
+          "maxSize": 2048,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 9637241,
+          "sha256": "d5c89891c56299d9215a3e76c03fe986229b8fa6c9e385db481b10b49f2a662a",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/75af7a0a760f084501cb9e73-linear.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 2026766,
+          "sha256": "042a59572d31dbbb2a811b0da499f2fb5fd470a800092c62f482e6977e28e235",
+          "roles": [
+            "metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "fingerprint": "26cdf29891cdd44694ba53442eb87e3c27ac226386e25fc5d0c662ac9348756d",
+      "status": "Prefab généré, contrôle visuel requis",
+      "warnings": []
+    },
+    {
+      "id": "M-02",
+      "name": "Engine Block",
+      "source": "Assets/Pieces/M-02_EngineBlock/4d9d408cfaf86a4cb2aab86198f9a098.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 85394844,
+        "totalBytes": 85394844,
+        "meshes": 1,
+        "vertices": 906533,
+        "triangles": 1493760,
+        "sceneTriangles": 1493760,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 6651324,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 19952570,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 11854786,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          0.833566,
+          0.4746212,
+          1.0087202
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 46934176,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 60000,
+        "sourceHash": "11ac7e9ac2f6027827d11ef0b5eaae5d00d20d92920c42ed49b7579325f14c5e"
+      },
+      "image": "Assets/Pieces/M-02_EngineBlock/M-02_EngineBlock.png",
+      "audio": "Assets/Pieces/M-02_EngineBlock/page_14_M-02_Engine_Block.mp3",
+      "optimizedModel": "Assets/Optimized/Models/M-02.glb",
+      "optimizedPrefab": "Assets/Optimized/Prefabs/M-02.prefab",
+      "optimizedTriangles": 59326,
+      "reductionPercent": 96.03,
+      "dimensions": [
+        0.833566,
+        0.4746212,
+        1.0087202
+      ],
+      "sourceTriangles": 1493760,
+      "variants": [
+        {
+          "lod": 0,
+          "path": "Assets/Optimized/Models/M-02.glb",
+          "budget": 60000,
+          "bytes": 3305412,
+          "sha256": "ec135a9f25ea0c36e351bc739a6f1822dddac3686534d2bc0623b3ffa36bc6ef",
+          "dimensions": [
+            0.833566,
+            0.4746212,
+            1.0087202
+          ],
+          "vertices": 80989,
+          "triangles": 59326,
+          "geometryBytes": 3303560,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 1,
+          "path": "Assets/Optimized/Meshes/M-02-LOD1.glb",
+          "budget": 27000,
+          "bytes": 1550060,
+          "sha256": "7383aef317879c0834517756d7020d8477952b28b0b4203efd6ac6a9c8ae1810",
+          "dimensions": [
+            0.833566,
+            0.4746212,
+            1.0087202
+          ],
+          "vertices": 43348,
+          "triangles": 26846,
+          "geometryBytes": 1548212,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 2,
+          "path": "Assets/Optimized/Meshes/M-02-LOD2.glb",
+          "budget": 10800,
+          "bytes": 716800,
+          "sha256": "26afc3507ccd3d10d27b2ff3cf6cf82438aea31af4bb2c646c5fd68d610b3d5b",
+          "dimensions": [
+            0.833566,
+            0.4746212,
+            1.0087202
+          ],
+          "vertices": 20325,
+          "triangles": 10759,
+          "geometryBytes": 714954,
+          "dimensionDrift": 0.0
+        }
+      ],
+      "textureVariants": [
+        {
+          "path": "Assets/Optimized/Textures/4c3cfa164fc3f5c00eb7a99d-normal.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": true,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 866196,
+          "sha256": "63100ca000e808907d4fcba1f3dd0ff7c60d02c9b4962853c65c73a97f814412",
+          "roles": [
+            "normalTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/97214c3c496bcc945c230956-srgb.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 2245118,
+          "sha256": "96746cb11ea7c0a3c39dd3e4fbfd094b42edcad5bf591303332628ac61938368",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/749224b6a263033efebd6bca-linear.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1448215,
+          "sha256": "634f02537a47229764f34d2603b9e007c5c85ed203fe997eba5b64f56d1f4140",
+          "roles": [
+            "metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "fingerprint": "5557a17c77d15ac44c1a7652b518eae453636538f7fb23a501082c2d175a630a",
+      "status": "Prefab généré, contrôle visuel requis",
+      "warnings": []
+    },
+    {
+      "id": "M-03",
+      "name": "Cylinder Head And Camshafts",
+      "source": "Assets/Pieces/M-03_CylinderHeadAndCamshafts/01e8c50456f9700153da83dd1ed37e2c.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 81962952,
+        "totalBytes": 81962952,
+        "meshes": 1,
+        "vertices": 931757,
+        "triangles": 1500000,
+        "sceneTriangles": 1500000,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 6483684,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 19734896,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 7926162,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.151251,
+          0.5692601,
+          0.4157421
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 47816224,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 55000,
+        "sourceHash": "38b34dd45d7d6d32d64c8ae3f41e84f0fc8682906166060db60f9be4d3c2631e"
+      },
+      "image": "Assets/Pieces/M-03_CylinderHeadAndCamshafts/M-03_CylinderHeadAndCamshafts.png",
+      "audio": "Assets/Pieces/M-03_CylinderHeadAndCamshafts/page_14_M-03_Cylinder_Head_and_Camshafts.mp3",
+      "optimizedModel": "Assets/Optimized/Models/M-03.glb",
+      "optimizedPrefab": "Assets/Optimized/Prefabs/M-03.prefab",
+      "optimizedTriangles": 55604,
+      "reductionPercent": 96.29,
+      "dimensions": [
+        1.151251,
+        0.5692601,
+        0.4157421
+      ],
+      "sourceTriangles": 1500000,
+      "variants": [
+        {
+          "lod": 0,
+          "path": "Assets/Optimized/Models/M-03.glb",
+          "budget": 55000,
+          "bytes": 3147564,
+          "sha256": "012764c5a111317d067dbbae6a66ca612d7d9ba92fc236f3332b071c0fc3746a",
+          "dimensions": [
+            1.151251,
+            0.5692601,
+            0.4157421
+          ],
+          "vertices": 77452,
+          "triangles": 55604,
+          "geometryBytes": 3145712,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 1,
+          "path": "Assets/Optimized/Meshes/M-03-LOD1.glb",
+          "budget": 24750,
+          "bytes": 1403124,
+          "sha256": "2f3cc489e7f061b7e1a375e4fe426bc8e9d5a6ee6d9aaff0d39d676d55d5cd95",
+          "dimensions": [
+            1.151251,
+            0.5692601,
+            0.4157421
+          ],
+          "vertices": 39228,
+          "triangles": 24329,
+          "geometryBytes": 1401270,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 2,
+          "path": "Assets/Optimized/Meshes/M-03-LOD2.glb",
+          "budget": 9900,
+          "bytes": 667176,
+          "sha256": "293699d53d99a62dcf727345387bfb9c3f8251be25115a7eb6ee02b7bcf1ae48",
+          "dimensions": [
+            1.151251,
+            0.5692601,
+            0.4157421
+          ],
+          "vertices": 18933,
+          "triangles": 9912,
+          "geometryBytes": 665328,
+          "dimensionDrift": 0.0
+        }
+      ],
+      "textureVariants": [
+        {
+          "path": "Assets/Optimized/Textures/35c246490f206dfc21660576-normal.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": true,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 824854,
+          "sha256": "3188b1f283f4dc36ff11a75389d61bda2252360448904cb311e140410de9593d",
+          "roles": [
+            "normalTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/5a58d7317c9c52430d0b625e-srgb.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 2173443,
+          "sha256": "9279f336e621abbe60f19998f3df1f46fa198418999bbe52f0d72b859863b3ef",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/8880618dc485942a31ff128f-linear.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 687596,
+          "sha256": "a58b90b0234239d41d016a4feea41d6c824c7a39d8f06dd200129dd2533f89cd",
+          "roles": [
+            "metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "fingerprint": "afeddf8b648090cfbb1a914a62af64d5e2290e31ac7fcd04c1183034ad2aebc2",
+      "status": "Prefab généré, contrôle visuel requis",
+      "warnings": []
+    },
+    {
+      "id": "M-04",
+      "name": "Crankshaft",
+      "source": "Assets/Pieces/M-04_Crankshaft/4262076006c6dae13970954870bf3bf6.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 76845932,
+        "totalBytes": 76845932,
+        "meshes": 1,
+        "vertices": 860830,
+        "triangles": 1500000,
+        "sceneTriangles": 1500000,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 6447499,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 15788357,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 9061527,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.199463,
+          0.2138011,
+          0.2101751
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 45546560,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 30000,
+        "sourceHash": "2a4115b08ed52274c2206e8566ca430d8b9ff175b26ea8d92ec13b3d492303d4"
+      },
+      "image": "Assets/Pieces/M-04_Crankshaft/M-04_Crankshaft.png",
+      "audio": "Assets/Pieces/M-04_Crankshaft/page_15_M-04_Crankshaft.mp3",
+      "optimizedModel": "Assets/Optimized/Models/M-04.glb",
+      "optimizedPrefab": "Assets/Optimized/Prefabs/M-04.prefab",
+      "optimizedTriangles": 30109,
+      "reductionPercent": 97.99,
+      "dimensions": [
+        1.199463,
+        0.2138011,
+        0.2101751
+      ],
+      "sourceTriangles": 1500000,
+      "variants": [
+        {
+          "lod": 0,
+          "path": "Assets/Optimized/Models/M-04.glb",
+          "budget": 30000,
+          "bytes": 1472876,
+          "sha256": "b4b82d3fe504d28aa8e71e7be14f1148caab0282d46155a19ef3442a548277de",
+          "dimensions": [
+            1.199463,
+            0.2138011,
+            0.2101751
+          ],
+          "vertices": 40324,
+          "triangles": 30109,
+          "geometryBytes": 1471022,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 1,
+          "path": "Assets/Optimized/Meshes/M-04-LOD1.glb",
+          "budget": 13500,
+          "bytes": 774544,
+          "sha256": "ccd3d7d26d378517eaa33a9497d7e4e55699e61581f31c3242c894d9ab9540a1",
+          "dimensions": [
+            1.199463,
+            0.2138011,
+            0.2101751
+          ],
+          "vertices": 21583,
+          "triangles": 13673,
+          "geometryBytes": 772694,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 2,
+          "path": "Assets/Optimized/Meshes/M-04-LOD2.glb",
+          "budget": 5400,
+          "bytes": 341812,
+          "sha256": "9f4b51c6de31747a7da1f9c576063bbd223bbfaec46ee1727a4723130fef2548",
+          "dimensions": [
+            1.199463,
+            0.2138011,
+            0.2101751
+          ],
+          "vertices": 9625,
+          "triangles": 5328,
+          "geometryBytes": 339968,
+          "dimensionDrift": 0.0
+        }
+      ],
+      "textureVariants": [
+        {
+          "path": "Assets/Optimized/Textures/ea10e1b6965cd41e01f5e040-normal.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": true,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 886669,
+          "sha256": "2df174c631431f76bbb65a3c42dab07c2ec1210cdc9deddb5d974a6ff25c86a2",
+          "roles": [
+            "normalTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/1c8b41cdd65b376fff0c8967-srgb.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 2076617,
+          "sha256": "33385a92083a6fa04b8b7b3fe187617e8b4e2fa0235e6a9b0f37ad0f4bdc08fc",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/f9b7d602767fd3b177665a0b-linear.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1118251,
+          "sha256": "30f069dc7067469acd5057a061d4a2ebb19b80ceb2a6f6e2856d9af6056efb86",
+          "roles": [
+            "metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "fingerprint": "3056115d28041bcd2b69c68f87fc2e1d146780cd6d9b71d1d3f37389451fc7bc",
+      "status": "Pilote approuvé par l’utilisateur",
+      "warnings": []
+    },
+    {
+      "id": "M-05",
+      "name": "Intake Manifold",
+      "source": "Assets/Pieces/M-05_IntakeManifold/fd72ab3c82cbe7904237d7072c7fb237.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 85028760,
+        "totalBytes": 85028760,
+        "meshes": 1,
+        "vertices": 858772,
+        "triangles": 1499636,
+        "sceneTriangles": 1499636,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 8838285,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 18471843,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 12240306,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.110538,
+          0.4856911,
+          0.4890941
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 45476336,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 40000,
+        "sourceHash": "b79f7e95851861f54f57b5e892631c2ebffac62b79532773ab7ae64a7fbd0a65"
+      },
+      "image": "Assets/Pieces/M-05_IntakeManifold/M-05_IntakeManifold.png",
+      "audio": "Assets/Pieces/M-05_IntakeManifold/page_15_M-05_Intake_Manifold.mp3",
+      "optimizedModel": "Assets/Optimized/Models/M-05.glb",
+      "optimizedPrefab": "Assets/Optimized/Prefabs/M-05.prefab",
+      "optimizedTriangles": 40663,
+      "reductionPercent": 97.29,
+      "dimensions": [
+        1.110538,
+        0.4856911,
+        0.4890941
+      ],
+      "sourceTriangles": 1499636,
+      "variants": [
+        {
+          "lod": 0,
+          "path": "Assets/Optimized/Models/M-05.glb",
+          "budget": 40000,
+          "bytes": 1608168,
+          "sha256": "4dabb609c2ab0a9b46e98549dba2ddd716a1b8b3b23a900f05ce0bf65634dae3",
+          "dimensions": [
+            1.110538,
+            0.4856911,
+            0.4890941
+          ],
+          "vertices": 42573,
+          "triangles": 40663,
+          "geometryBytes": 1606314,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 1,
+          "path": "Assets/Optimized/Meshes/M-05-LOD1.glb",
+          "budget": 18000,
+          "bytes": 810244,
+          "sha256": "4ed4951d3baf2c3237cb178daa0444b938c977d01a8526f8c985d9acd4d5039c",
+          "dimensions": [
+            1.110538,
+            0.4856911,
+            0.4890941
+          ],
+          "vertices": 21934,
+          "triangles": 17751,
+          "geometryBytes": 808394,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 2,
+          "path": "Assets/Optimized/Meshes/M-05-LOD2.glb",
+          "budget": 7200,
+          "bytes": 375940,
+          "sha256": "9e733a1ba47daf70e94682e8a1dc8a22dbb317252ee485a61017797c10b6bc9e",
+          "dimensions": [
+            1.110538,
+            0.4856911,
+            0.4890941
+          ],
+          "vertices": 10361,
+          "triangles": 7090,
+          "geometryBytes": 374092,
+          "dimensionDrift": 0.0
+        }
+      ],
+      "textureVariants": [
+        {
+          "path": "Assets/Optimized/Textures/f3fa5194c231f036dfb7b07f-normal.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": true,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1013654,
+          "sha256": "c946c0c0866261730b43ee84d506b79670ec109d6647243bd269ad0811bbdfea",
+          "roles": [
+            "normalTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/1396691c42284891741e960c-srgb.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 2075071,
+          "sha256": "2ace2d3e27fd093bfa689f8e9374ab53e3760be5e5b87ca4c45eb10df01aae4e",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/300bd385397c6f8e5b75d90b-linear.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1443917,
+          "sha256": "b7abcb6205c1825200d1bc3a50d3b2b33e4ade1bf4a36feed717188787e72425",
+          "roles": [
+            "metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "fingerprint": "8d5ccd38d05339a0844639a1a27cd04de8fa320a2711b7a87c0135baf708dbc1",
+      "status": "Prefab généré, contrôle visuel requis",
+      "warnings": []
+    },
+    {
+      "id": "M-06",
+      "name": "Auxiliary Pump",
+      "source": "Assets/Pieces/M-06_AuxiliaryPump/be88aa71996e274aa420fc8b5fc6c115.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 79805488,
+        "totalBytes": 79805488,
+        "meshes": 1,
+        "vertices": 850763,
+        "triangles": 1500000,
+        "sceneTriangles": 1500000,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 7421099,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 15412931,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 11745057,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.038935,
+          0.6306102,
+          1.0391433
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 45224416,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 25000,
+        "sourceHash": "6c61c4b2ee27077f07dacbe24e33cc13f15a42c97768ce31cfd705de5a1b41cb"
+      },
+      "image": "Assets/Pieces/M-06_AuxiliaryPump/M-06_AuxiliaryPump_target.jpg",
+      "audio": "Assets/Pieces/M-06_AuxiliaryPump/page_16_M-06_Auxiliary_Pump.mp3",
+      "optimizedModel": "Assets/Optimized/Models/M-06.glb",
+      "optimizedPrefab": "Assets/Optimized/Prefabs/M-06.prefab",
+      "optimizedTriangles": 25272,
+      "reductionPercent": 98.32,
+      "dimensions": [
+        1.038935,
+        0.6306102,
+        1.0391433
+      ],
+      "sourceTriangles": 1500000,
+      "variants": [
+        {
+          "lod": 0,
+          "path": "Assets/Optimized/Models/M-06.glb",
+          "budget": 25000,
+          "bytes": 1230116,
+          "sha256": "b5fc92542146bfd8a7b495fbc3c1524e7e36f5e7c93ffa293bd25a17b5046470",
+          "dimensions": [
+            1.038935,
+            0.6306102,
+            1.0391433
+          ],
+          "vertices": 33645,
+          "triangles": 25272,
+          "geometryBytes": 1228272,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 1,
+          "path": "Assets/Optimized/Meshes/M-06-LOD1.glb",
+          "budget": 11250,
+          "bytes": 644180,
+          "sha256": "d448296662d3752076dedc2156a5fc82181d3c8d91e579fbdbdf006037aa4d35",
+          "dimensions": [
+            1.038935,
+            0.6306102,
+            1.0391433
+          ],
+          "vertices": 17959,
+          "triangles": 11275,
+          "geometryBytes": 642338,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 2,
+          "path": "Assets/Optimized/Meshes/M-06-LOD2.glb",
+          "budget": 4500,
+          "bytes": 286448,
+          "sha256": "af36b39206dca2702a5125d2cbfe873b5b8fa23631dcb85610b6c24384d9b013",
+          "dimensions": [
+            1.038935,
+            0.6306102,
+            1.0391433
+          ],
+          "vertices": 8062,
+          "triangles": 4438,
+          "geometryBytes": 284612,
+          "dimensionDrift": 0.0
+        }
+      ],
+      "textureVariants": [
+        {
+          "path": "Assets/Optimized/Textures/2810ce95ee1841b15125e207-normal.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": true,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 712026,
+          "sha256": "685b233e1ccc1e350e976d43e681e866fa5bccfd1d90cd999d0523f35912f106",
+          "roles": [
+            "normalTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/f4115178acb75b1d8d015e86-srgb.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1818476,
+          "sha256": "f4b15478071778d13a2f3c135b28d00a05abdbb9e70e0553ac1841e69bc6d508",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/68d5c2b9a00b7787cc4c02ae-linear.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1292617,
+          "sha256": "5a3c8dcde3b2c199bbdd770872142f9a862efe14663295c9a16aa30b2a51219a",
+          "roles": [
+            "metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "fingerprint": "40887101bda6fedeea412be20ef37d67b87f4e885654747f15f87f8971258bc6",
+      "status": "Prefab généré, contrôle visuel requis",
+      "warnings": []
+    },
+    {
+      "id": "M-07",
+      "name": "Fluid Rail With Fittings",
+      "source": "Assets/Pieces/M-07_FluidRailWithFittings/849b9a6135e2a4803537c883b99928ee.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 70047444,
+        "totalBytes": 70047444,
+        "meshes": 1,
+        "vertices": 803175,
+        "triangles": 1500000,
+        "sceneTriangles": 1500000,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 5131199,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 13089836,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 8122827,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          0.661681,
+          1.1875852,
+          0.3372872
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 43701600,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 20000,
+        "sourceHash": "5665204f241d21feb821650bd9e411198a73ed3d76a3b59fde428919c6105d3e"
+      },
+      "image": "Assets/Pieces/M-07_FluidRailWithFittings/M-07_FluidRailWithFittings.png",
+      "audio": "Assets/Pieces/M-07_FluidRailWithFittings/page_16_M-07_Fluid_Rail_with_Fittings.mp3",
+      "optimizedModel": "Assets/Optimized/Models/M-07.glb",
+      "optimizedPrefab": "Assets/Optimized/Prefabs/M-07.prefab",
+      "optimizedTriangles": 19833,
+      "reductionPercent": 98.68,
+      "dimensions": [
+        0.661681,
+        1.1875852,
+        0.3372872
+      ],
+      "sourceTriangles": 1500000,
+      "variants": [
+        {
+          "lod": 0,
+          "path": "Assets/Optimized/Models/M-07.glb",
+          "budget": 20000,
+          "bytes": 849392,
+          "sha256": "d58738928f2627a96cfeb48e9cd3a0109b14f6a96d8a3f7be54c0c46684165be",
+          "dimensions": [
+            0.661681,
+            1.1875852,
+            0.3372872
+          ],
+          "vertices": 22767,
+          "triangles": 19833,
+          "geometryBytes": 847542,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 1,
+          "path": "Assets/Optimized/Meshes/M-07-LOD1.glb",
+          "budget": 9000,
+          "bytes": 461420,
+          "sha256": "cfa656b018bb96411146d1ea80b70e1601a14884ba340009cad7d7eabd9b6b96",
+          "dimensions": [
+            0.661681,
+            1.1875852,
+            0.3372872
+          ],
+          "vertices": 12666,
+          "triangles": 9043,
+          "geometryBytes": 459570,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 2,
+          "path": "Assets/Optimized/Meshes/M-07-LOD2.glb",
+          "budget": 3600,
+          "bytes": 216436,
+          "sha256": "2c02ef82debb7bdab9aa26df9858c35c0a47614e1bb3af43f56c90017792d06a",
+          "dimensions": [
+            0.661681,
+            1.1875852,
+            0.3372872
+          ],
+          "vertices": 6033,
+          "triangles": 3589,
+          "geometryBytes": 214590,
+          "dimensionDrift": 0.0
+        }
+      ],
+      "textureVariants": [
+        {
+          "path": "Assets/Optimized/Textures/b3f274e6506fccc471e45471-normal.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": true,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 791899,
+          "sha256": "3122b35c673c4d83d0ae77b310cf1345afee38ea7884efd8b775d74d2b52fbba",
+          "roles": [
+            "normalTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/1c9f7de64a99d06fb9d28d45-srgb.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 2098413,
+          "sha256": "ec6ffb418712b1b48715898c21b46d17662820e984e661c233a9ed6aa7778dff",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/c7b04c1e033454cd1d2ad8eb-linear.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 771319,
+          "sha256": "333308103d38f004c505235c3bc5e7b9ee914681a8d10cc0abb346efffd5e82e",
+          "roles": [
+            "metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "fingerprint": "da1abe19473ee56a0b02436cae6b1324028b3188e67e4381c7d672ba37d14458",
+      "status": "Prefab généré, contrôle visuel requis",
+      "warnings": []
+    },
+    {
+      "id": "M-08",
+      "name": "Pistons",
+      "source": "Assets/Pieces/M-08_Pistons/79c8e7d19af8a77d752429245741ea27.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 87741668,
+        "totalBytes": 87741668,
+        "meshes": 1,
+        "vertices": 879140,
+        "triangles": 1499958,
+        "sceneTriangles": 1499958,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 7105259,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 18910092,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 15592354,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.039816,
+          0.6347522,
+          1.0364532
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 46131976,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 25000,
+        "sourceHash": "59ca2524c1fdbe4a276ddbc42d3a3f174885acfa9fbc8e01a240128bebfee8a2"
+      },
+      "image": "Assets/Pieces/M-08_Pistons/M-08_Pistons_target.jpg",
+      "audio": "Assets/Pieces/M-08_Pistons/page_17_M-08_Pistons.mp3",
+      "optimizedModel": "Assets/Optimized/Models/M-08.glb",
+      "optimizedPrefab": "Assets/Optimized/Prefabs/M-08.prefab",
+      "optimizedTriangles": 25139,
+      "reductionPercent": 98.32,
+      "dimensions": [
+        1.039816,
+        0.6347522,
+        1.0364532
+      ],
+      "sourceTriangles": 1499958,
+      "variants": [
+        {
+          "lod": 0,
+          "path": "Assets/Optimized/Models/M-08.glb",
+          "budget": 25000,
+          "bytes": 1149004,
+          "sha256": "8a6c562eada77f54deae810c5fb354e05986408f1525dc3693a6f9e8fdc9b64e",
+          "dimensions": [
+            1.039816,
+            0.6347522,
+            1.0364532
+          ],
+          "vertices": 31135,
+          "triangles": 25139,
+          "geometryBytes": 1147154,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 1,
+          "path": "Assets/Optimized/Meshes/M-08-LOD1.glb",
+          "budget": 11250,
+          "bytes": 598056,
+          "sha256": "2ee9d586cd1d129463317e852146eb71fd5628e25fc674b754b825ba6dd5fc1f",
+          "dimensions": [
+            1.039816,
+            0.6347522,
+            1.0364532
+          ],
+          "vertices": 16523,
+          "triangles": 11246,
+          "geometryBytes": 596212,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 2,
+          "path": "Assets/Optimized/Meshes/M-08-LOD2.glb",
+          "budget": 4500,
+          "bytes": 263780,
+          "sha256": "58095791da98334ce4dc085ff2eb6d57b719c36098990da20eb113d43af09f59",
+          "dimensions": [
+            1.039816,
+            0.6347522,
+            1.0364532
+          ],
+          "vertices": 7351,
+          "triangles": 4451,
+          "geometryBytes": 261938,
+          "dimensionDrift": 0.0
+        }
+      ],
+      "textureVariants": [
+        {
+          "path": "Assets/Optimized/Textures/8171f0cbcdb78bda24df5e8c-normal.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": true,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 799329,
+          "sha256": "fb4a869c04e075d3e7fbb0d9aaf723354bc6426ac03a13784ba71bed87266694",
+          "roles": [
+            "normalTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/a5e78c89f8aeb0f8356dd462-srgb.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 2031652,
+          "sha256": "c9f0eeb53857358ebd8133807a022072ac0432cf43fccb7fe53df2613dc89e45",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/197a78ab1a6a3f0e9731a5a8-linear.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1647136,
+          "sha256": "d56f32c146dc3d7ee8ff982cef12f40dd8cb22492c0f18ffe763debd2bf6f6c9",
+          "roles": [
+            "metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "fingerprint": "23636c45ec8b1cab975ff6e024bc6e3f58747e4d8bee9e6a237d131464a9f5ae",
+      "status": "Prefab généré, contrôle visuel requis",
+      "warnings": []
+    },
+    {
+      "id": "M-09",
+      "name": "Connecting Rods",
+      "source": "Assets/Pieces/M-09_ConnectingRods/b796811b895501daf184af404459691c.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 74509716,
+        "totalBytes": 74509716,
+        "meshes": 1,
+        "vertices": 866015,
+        "triangles": 1498088,
+        "sceneTriangles": 1498088,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 7035759,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 14733059,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 7049375,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.133727,
+          0.1627151,
+          0.4780451
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 45689536,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 20000,
+        "sourceHash": "47c5036c194d5b63a7adfb8c1d8c0e0171a63f6b1b927432c137cf5ad1b403f0"
+      },
+      "image": "Assets/Pieces/M-09_ConnectingRods/M-09_ConnectingRods_target.jpg",
+      "audio": "Assets/Pieces/M-09_ConnectingRods/page_17_M-09_Connecting_Rods.mp3",
+      "optimizedModel": "Assets/Optimized/Models/M-09.glb",
+      "optimizedPrefab": "Assets/Optimized/Prefabs/M-09.prefab",
+      "optimizedTriangles": 20091,
+      "reductionPercent": 98.66,
+      "dimensions": [
+        1.133727,
+        0.1627151,
+        0.4780451
+      ],
+      "sourceTriangles": 1498088,
+      "variants": [
+        {
+          "lod": 0,
+          "path": "Assets/Optimized/Models/M-09.glb",
+          "budget": 20000,
+          "bytes": 986108,
+          "sha256": "97b20c6b864d6c015ba9c3941f01f5addf80cc6b7211e4d02f9611a5a5817aa2",
+          "dimensions": [
+            1.133727,
+            0.1627151,
+            0.4780451
+          ],
+          "vertices": 26991,
+          "triangles": 20091,
+          "geometryBytes": 984258,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 1,
+          "path": "Assets/Optimized/Meshes/M-09-LOD1.glb",
+          "budget": 9000,
+          "bytes": 511204,
+          "sha256": "55007b939c1bc232ca83619487498eb159bb50fa82541284715bae83f6c079ac",
+          "dimensions": [
+            1.133727,
+            0.1627151,
+            0.4780451
+          ],
+          "vertices": 14225,
+          "triangles": 9026,
+          "geometryBytes": 509356,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 2,
+          "path": "Assets/Optimized/Meshes/M-09-LOD2.glb",
+          "budget": 3600,
+          "bytes": 229856,
+          "sha256": "783258d22af07ed680758f4a6648823030ca66f10886c0a677b14901767c4aa4",
+          "dimensions": [
+            1.133727,
+            0.1627151,
+            0.4780451
+          ],
+          "vertices": 6443,
+          "triangles": 3640,
+          "geometryBytes": 228016,
+          "dimensionDrift": 0.0
+        }
+      ],
+      "textureVariants": [
+        {
+          "path": "Assets/Optimized/Textures/75abc4076ec2a85b2f1faec3-normal.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": true,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 877416,
+          "sha256": "9ffaf888bf556684c17701a01310cef2b98677337aa976a60eab7119b069b466",
+          "roles": [
+            "normalTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/bc08567cf9c421393cb2e307-srgb.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1774057,
+          "sha256": "e0a2c19f9d92b1eb610bc8dd72a9ddf7a22f1148cae344aa95cc7883376a957e",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/b2ac81c71563106b413db3bf-linear.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 782973,
+          "sha256": "48bbe1142d2bca11f654646d5641a609577b7aa76660f8ed054523356f4b9030",
+          "roles": [
+            "metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "fingerprint": "5b4ac1e63d080245b27d1bf743dc837d432b9209f2925f11589fce279ce61d10",
+      "status": "Prefab généré, contrôle visuel requis",
+      "warnings": []
+    },
+    {
+      "id": "M-10",
+      "name": "Turbochargers",
+      "source": "Assets/Pieces/M-10_Turbochargers/69aacd0cfb88414ad434463256ff3402.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 79939240,
+        "totalBytes": 79939240,
+        "meshes": 1,
+        "vertices": 865026,
+        "triangles": 1500000,
+        "sceneTriangles": 1500000,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 5922109,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 16882055,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 11452253,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          0.903605,
+          0.5470162,
+          0.9394742
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 45680832,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 50000,
+        "sourceHash": "15825470881e47ba9e6799d0af6a67934b706f167a31ee4f613b00b21b331dbb"
+      },
+      "image": "Assets/Pieces/M-10_Turbochargers/M-10_Turbochargers.png",
+      "audio": "Assets/Pieces/M-10_Turbochargers/page_18_M-10_Turbochargers.mp3",
+      "optimizedModel": "Assets/Optimized/Models/M-10.glb",
+      "optimizedPrefab": "Assets/Optimized/Prefabs/M-10.prefab",
+      "optimizedTriangles": 50270,
+      "reductionPercent": 96.65,
+      "dimensions": [
+        0.903605,
+        0.5470162,
+        0.9394742
+      ],
+      "sourceTriangles": 1500000,
+      "variants": [
+        {
+          "lod": 0,
+          "path": "Assets/Optimized/Models/M-10.glb",
+          "budget": 50000,
+          "bytes": 2188880,
+          "sha256": "a4834ce3520fa62b9e0ffa9272577d934af96df73c1f97fdb542ba2fa4dda270",
+          "dimensions": [
+            0.903605,
+            0.5470162,
+            0.9394742
+          ],
+          "vertices": 58919,
+          "triangles": 50270,
+          "geometryBytes": 2187028,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 1,
+          "path": "Assets/Optimized/Meshes/M-10-LOD1.glb",
+          "budget": 22500,
+          "bytes": 1132776,
+          "sha256": "4469e48a3b5ad31ed63c5a95dd6567196d5e5994fdc0e8cc2417c4acf51b6ccf",
+          "dimensions": [
+            0.903605,
+            0.5470162,
+            0.9394742
+          ],
+          "vertices": 31181,
+          "triangles": 22189,
+          "geometryBytes": 1130926,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 2,
+          "path": "Assets/Optimized/Meshes/M-10-LOD2.glb",
+          "budget": 9000,
+          "bytes": 525980,
+          "sha256": "dfd2ed698b8351687ba7cee6fcb0b2bf33d04421e2783cd59a493b258d7a633d",
+          "dimensions": [
+            0.903605,
+            0.5470162,
+            0.9394742
+          ],
+          "vertices": 14705,
+          "triangles": 8929,
+          "geometryBytes": 524134,
+          "dimensionDrift": 0.0
+        }
+      ],
+      "textureVariants": [
+        {
+          "path": "Assets/Optimized/Textures/faef2f8e5bf3041d8604d377-normal.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": true,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 704672,
+          "sha256": "cdcdb49144d2dbc13ea5dbaa406dc2887fe76506b34444e19032aae431f8cfb4",
+          "roles": [
+            "normalTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/fc47820f2aafec5ab74dfe58-srgb.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 2278818,
+          "sha256": "0372ebd76488a932212132d9f093f0ec2a60780f7e11cc8c722544e806fb2701",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/ffbe89770bbfcf92be96f707-linear.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1429327,
+          "sha256": "71870da989c57bcfe3b083ecb3e5f133babc7d48e517ce05bf340ce88c092c51",
+          "roles": [
+            "metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "fingerprint": "0ba380ab674562ff8570f64225d4c61d4e8d3444ed3e7a040132bd30f38a35fd",
+      "status": "Prefab généré, contrôle visuel requis",
+      "warnings": []
+    },
+    {
+      "id": "M-11",
+      "name": "Exhaust Manifold",
+      "source": "Assets/Pieces/M-11_ExhaustManifold/bb35803e99f9c5fc0b588c3afa6c9a88.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 84099552,
+        "totalBytes": 84099552,
+        "meshes": 1,
+        "vertices": 857279,
+        "triangles": 1498620,
+        "sceneTriangles": 1498620,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 6845975,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 17445311,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 14389911,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.090094,
+          0.4529811,
+          0.4838381
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 45416368,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 45000,
+        "sourceHash": "4004b0b8497201c7b2c374d83a1bc822315d3b244c11191d4f27afff3933acb1"
+      },
+      "image": "Assets/Pieces/M-11_ExhaustManifold/M-11_ExhaustManifold_target.jpg",
+      "audio": "Assets/Pieces/M-11_ExhaustManifold/page_18_M-11_Exhaust_Manifold.mp3",
+      "optimizedModel": "Assets/Optimized/Models/M-11.glb",
+      "optimizedPrefab": "Assets/Optimized/Prefabs/M-11.prefab",
+      "optimizedTriangles": 45427,
+      "reductionPercent": 96.97,
+      "dimensions": [
+        1.090094,
+        0.4529811,
+        0.4838381
+      ],
+      "sourceTriangles": 1498620,
+      "variants": [
+        {
+          "lod": 0,
+          "path": "Assets/Optimized/Models/M-11.glb",
+          "budget": 45000,
+          "bytes": 1998064,
+          "sha256": "581a70fab7bb9886c360abcec3aff0b9b72241f544c69035f533efff38d768ee",
+          "dimensions": [
+            1.090094,
+            0.4529811,
+            0.4838381
+          ],
+          "vertices": 53864,
+          "triangles": 45427,
+          "geometryBytes": 1996210,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 1,
+          "path": "Assets/Optimized/Meshes/M-11-LOD1.glb",
+          "budget": 20250,
+          "bytes": 1061508,
+          "sha256": "0783c5fa97643c3e80d958d4725501a5fb7e702f5e07a0a07e99a7b1b160f576",
+          "dimensions": [
+            1.090094,
+            0.4529811,
+            0.4838381
+          ],
+          "vertices": 29347,
+          "triangles": 20092,
+          "geometryBytes": 1059656,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 2,
+          "path": "Assets/Optimized/Meshes/M-11-LOD2.glb",
+          "budget": 8100,
+          "bytes": 491608,
+          "sha256": "ee3ebf4351758c4297fc9de76e9dbcba223ac1fe86452af7cd0983151e14668d",
+          "dimensions": [
+            1.090094,
+            0.4529811,
+            0.4838381
+          ],
+          "vertices": 13789,
+          "triangles": 8085,
+          "geometryBytes": 489758,
+          "dimensionDrift": 0.0
+        }
+      ],
+      "textureVariants": [
+        {
+          "path": "Assets/Optimized/Textures/befa6274ecfae35ebb3e8029-normal.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": true,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 792807,
+          "sha256": "c125b085542f3dae77bbf31dea9b19e767cdc209cfc1705b28d429129e05739c",
+          "roles": [
+            "normalTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/2c279681bb0ab6285dc16b29-srgb.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 2312434,
+          "sha256": "fb56bb886dc9ad91fe41a7fd95cfa192b24a4157fc0b1fa29410324a992ff4f4",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/830d74fe1d49788fb6c66d3c-linear.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 2088122,
+          "sha256": "b83d35daf2899e64ba6de5fd516470aa7e001ea9f5b9789a62d680133983a3bb",
+          "roles": [
+            "metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "fingerprint": "26d212dc5d84f30727d697bceca5ebc41ff0b059f386dd8c09918450f8e616d0",
+      "status": "Prefab généré, contrôle visuel requis",
+      "warnings": []
+    },
+    {
+      "id": "M-12",
+      "name": "Intercooler",
+      "source": "Assets/Pieces/M-12_Intercooler/4f247f593acdede859acab15d129a44b.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 100239588,
+        "totalBytes": 100239588,
+        "meshes": 1,
+        "vertices": 862594,
+        "triangles": 1498866,
+        "sceneTriangles": 1498866,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 14004330,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 25413497,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 15230371,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.185582,
+          0.4362091,
+          0.4466561
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 45589400,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 30000,
+        "sourceHash": "527b0c559def11a36c4fe1ae6b749ad74d26df472f03709b13ac51f2cfc4eacc"
+      },
+      "image": "Assets/Pieces/M-12_Intercooler/M-12_Intercooler_target.jpg",
+      "audio": "Assets/Pieces/M-12_Intercooler/page_19_M-12_Intercooler.mp3",
+      "optimizedModel": "Assets/Optimized/Models/M-12.glb",
+      "optimizedPrefab": "Assets/Optimized/Prefabs/M-12.prefab",
+      "optimizedTriangles": 30445,
+      "reductionPercent": 97.97,
+      "dimensions": [
+        1.185582,
+        0.4362091,
+        0.4466561
+      ],
+      "sourceTriangles": 1498866,
+      "variants": [
+        {
+          "lod": 0,
+          "path": "Assets/Optimized/Models/M-12.glb",
+          "budget": 30000,
+          "bytes": 1531272,
+          "sha256": "6191217d5d2dceadb65b402bdc289a5ec34bb701118a1642ab8470eca1a2d283",
+          "dimensions": [
+            1.185582,
+            0.4362091,
+            0.4466561
+          ],
+          "vertices": 42086,
+          "triangles": 30445,
+          "geometryBytes": 1529422,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 1,
+          "path": "Assets/Optimized/Meshes/M-12-LOD1.glb",
+          "budget": 13500,
+          "bytes": 806084,
+          "sha256": "f7d4586cd7c553bee0f4f6bf9d0d08a8b9b1f32a38b71086b3bcc8a120f0654e",
+          "dimensions": [
+            1.185582,
+            0.4362091,
+            0.4466561
+          ],
+          "vertices": 22499,
+          "triangles": 14045,
+          "geometryBytes": 804238,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 2,
+          "path": "Assets/Optimized/Meshes/M-12-LOD2.glb",
+          "budget": 5400,
+          "bytes": 366096,
+          "sha256": "5500afbdffc5dd057e76e75e85de8dc551035bf51731c8801829228d662ba72d",
+          "dimensions": [
+            1.185582,
+            0.4362091,
+            0.4466561
+          ],
+          "vertices": 10321,
+          "triangles": 5663,
+          "geometryBytes": 364250,
+          "dimensionDrift": 0.0
+        }
+      ],
+      "textureVariants": [
+        {
+          "path": "Assets/Optimized/Textures/eb59f79b3c4296bda8c2fa00-normal.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": true,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1656244,
+          "sha256": "adaf6d60205fcad3db807bd274b5be1724ae7eecf0afa95984f2b2adb6f96051",
+          "roles": [
+            "normalTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/96d878dde8bd5f303d7a454e-srgb.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 2463192,
+          "sha256": "20b0ee0ef5089b95d22e7f5fbddbfd8fa8202660d6dcf25c417ae8d2c6b9b896",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/db4bd8ef5b1f7b8ad5b8be99-linear.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 2039556,
+          "sha256": "c11d9036ac7f72222048c09d3880de06c3698be3d0566e8e03f325d2d9200dac",
+          "roles": [
+            "metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "fingerprint": "73bc222b415903f38c4bac11c0847bbd87f1ac5c0c9ecda8714fc6af500aa7fb",
+      "status": "Prefab généré, contrôle visuel requis",
+      "warnings": []
+    },
+    {
+      "id": "M-13",
+      "name": "Radiator",
+      "source": "Assets/Pieces/M-13_Radiator/6c4561145c7f8eddc842f9cd8de5baa8.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 102738516,
+        "totalBytes": 102738516,
+        "meshes": 1,
+        "vertices": 870432,
+        "triangles": 1500000,
+        "sceneTriangles": 1500000,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 16028887,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 27350396,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 13503424,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          0.998886,
+          0.7156661,
+          0.3816621
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 45853824,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 35000,
+        "sourceHash": "1fc0d15ba528fc5996706b8ab5f7780b570596fbc1e37ab1498aea4380032266"
+      },
+      "image": "Assets/Pieces/M-13_Radiator/M-13_Radiator_target.jpg",
+      "audio": "Assets/Pieces/M-13_Radiator/page_19_M-12_Intercooler.mp3",
+      "optimizedModel": "Assets/Optimized/Models/M-13.glb",
+      "optimizedPrefab": "Assets/Optimized/Prefabs/M-13.prefab",
+      "optimizedTriangles": 34995,
+      "reductionPercent": 97.67,
+      "dimensions": [
+        0.998886,
+        0.7156661,
+        0.3816621
+      ],
+      "sourceTriangles": 1500000,
+      "variants": [
+        {
+          "lod": 0,
+          "path": "Assets/Optimized/Models/M-13.glb",
+          "budget": 35000,
+          "bytes": 1697936,
+          "sha256": "9a7b0f2fdd837b853cd0a20048a55e1ddeffb93eaf2b3f47b5c8f85b6418ac7f",
+          "dimensions": [
+            0.998886,
+            0.7156661,
+            0.3816621
+          ],
+          "vertices": 46441,
+          "triangles": 34995,
+          "geometryBytes": 1696082,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 1,
+          "path": "Assets/Optimized/Meshes/M-13-LOD1.glb",
+          "budget": 15750,
+          "bytes": 832280,
+          "sha256": "70988dadaa373e0c0a11822ab599d3aded966fe8a70f14fb6eff6033d625d518",
+          "dimensions": [
+            0.998886,
+            0.7156661,
+            0.3816621
+          ],
+          "vertices": 23124,
+          "triangles": 15077,
+          "geometryBytes": 830430,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 2,
+          "path": "Assets/Optimized/Meshes/M-13-LOD2.glb",
+          "budget": 6300,
+          "bytes": 358584,
+          "sha256": "97f478150b1cb0c93ef1434a67d90e0d3edf066761708870d01487030e94e113",
+          "dimensions": [
+            0.998886,
+            0.7156661,
+            0.3816621
+          ],
+          "vertices": 9962,
+          "triangles": 6326,
+          "geometryBytes": 356740,
+          "dimensionDrift": 0.0
+        }
+      ],
+      "textureVariants": [
+        {
+          "path": "Assets/Optimized/Textures/fe27e3e568a19312aef46e48-normal.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": true,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1903597,
+          "sha256": "9f5beb725f710d830e8d3f6e87bbe682b780e57f25fe3e441364d905e93a8633",
+          "roles": [
+            "normalTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/5d7cc08bdbc8c53b92a2c60f-srgb.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 2264167,
+          "sha256": "46d9f3614da3d0bfe71c335963eda67598f6518fa2fd8c8714d840cb7f9025fc",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/4e566932fedbf8f59677bab5-linear.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1427244,
+          "sha256": "7f840f9761e1c99c0076ce4713d333d4c063bc8536d2a2db9edf5a8cad91706e",
+          "roles": [
+            "metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "fingerprint": "3f5cb9d6fcbb95995a2d07e40a96e38d413aa9de04ab92b759cac80634705ec1",
+      "status": "Prefab généré, contrôle visuel requis",
+      "warnings": [
+        "Audio identique à M-12 selon l’audit initial."
+      ]
+    },
+    {
+      "id": "M-14",
+      "name": "Injectors",
+      "source": "Assets/Pieces/M-14_Injectors/4cf8fb71fa35235b7a59642d23589926.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 87096284,
+        "totalBytes": 87096284,
+        "meshes": 1,
+        "vertices": 908217,
+        "triangles": 1499776,
+        "sceneTriangles": 1499776,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 8739472,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 18490512,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 12804058,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.119085,
+          0.7304032,
+          0.5424811
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 47060256,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 14000,
+        "sourceHash": "bc692ed98ce7381d02183cbbaea9261f08a9fa72ad00f2b6618560c0e529589f"
+      },
+      "image": "Assets/Pieces/M-14_Injectors/M-14_Injectors.png",
+      "audio": "Assets/Pieces/M-14_Injectors/page_20_M-14_Injectors.mp3",
+      "optimizedModel": "Assets/Optimized/Models/M-14.glb",
+      "optimizedPrefab": "Assets/Optimized/Prefabs/M-14.prefab",
+      "optimizedTriangles": 13951,
+      "reductionPercent": 99.07,
+      "dimensions": [
+        1.119085,
+        0.7304032,
+        0.5424811
+      ],
+      "sourceTriangles": 1499776,
+      "variants": [
+        {
+          "lod": 0,
+          "path": "Assets/Optimized/Models/M-14.glb",
+          "budget": 14000,
+          "bytes": 746420,
+          "sha256": "2d669d9bf347e986406086726dad27bd07f8f01d162a8a16911be261785096f1",
+          "dimensions": [
+            1.119085,
+            0.7304032,
+            0.5424811
+          ],
+          "vertices": 20652,
+          "triangles": 13951,
+          "geometryBytes": 744570,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 1,
+          "path": "Assets/Optimized/Meshes/M-14-LOD1.glb",
+          "budget": 6300,
+          "bytes": 387168,
+          "sha256": "a19ead312030f07350d9106fe0e96e0c9404f9e97ab1eab60e3b4b503b6632fd",
+          "dimensions": [
+            1.119085,
+            0.7304032,
+            0.5424811
+          ],
+          "vertices": 10871,
+          "triangles": 6242,
+          "geometryBytes": 385324,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 2,
+          "path": "Assets/Optimized/Meshes/M-14-LOD2.glb",
+          "budget": 2520,
+          "bytes": 171284,
+          "sha256": "508905dd7d0f372440678452a8f7a18471e09326bacf63e66fa08120bf05a934",
+          "dimensions": [
+            1.119085,
+            0.7304032,
+            0.5424811
+          ],
+          "vertices": 4822,
+          "triangles": 2523,
+          "geometryBytes": 169442,
+          "dimensionDrift": 0.0
+        }
+      ],
+      "textureVariants": [
+        {
+          "path": "Assets/Optimized/Textures/61339993aa0abd5212b75162-normal.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": true,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1001467,
+          "sha256": "20b1d3812621998cce617f0cbf122774823da7f644254a5e3254b2bf8c036f45",
+          "roles": [
+            "normalTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/5a16e4ca0b275e8f58c79126-srgb.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 2022642,
+          "sha256": "dd37ba3fe5a2497cf4cadbf11285d95a344ab2082f668c31a47c609843a2eb04",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/b6a3cba8db6faac4ed23b9db-linear.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1558166,
+          "sha256": "a0c3994af420414fcf3025b8736e30f090572aab41d1265eebf8f9bceffd44cd",
+          "roles": [
+            "metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "fingerprint": "a0556b59a751ef63332aff53ffc751466e7602007bba33170cde40159aa61451",
+      "status": "Prefab généré, contrôle visuel requis",
+      "warnings": []
+    },
+    {
+      "id": "M-15",
+      "name": "Spark Plugs",
+      "source": "Assets/Pieces/M-15_SparkPlugs/bc033db8ea5ff2ad0e205cc3297e5bee.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 82938028,
+        "totalBytes": 82938028,
+        "meshes": 1,
+        "vertices": 883278,
+        "triangles": 1500000,
+        "sceneTriangles": 1500000,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 7840646,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 17434957,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 11395539,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.197029,
+          0.4051481,
+          0.4446621
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 46264896,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 14000,
+        "sourceHash": "13dc1cab714700714aecae793f3c6c674471f46b541fad8a5b9921e2f108ba99"
+      },
+      "image": "Assets/Pieces/M-15_SparkPlugs/M-15_SparkPlugs_target.jpg",
+      "audio": "Assets/Pieces/M-15_SparkPlugs/page_20_M-15_Spark_Plugs.mp3",
+      "optimizedModel": "Assets/Optimized/Models/M-15.glb",
+      "optimizedPrefab": "Assets/Optimized/Prefabs/M-15.prefab",
+      "optimizedTriangles": 14102,
+      "reductionPercent": 99.06,
+      "dimensions": [
+        1.197029,
+        0.4051481,
+        0.4446621
+      ],
+      "sourceTriangles": 1500000,
+      "variants": [
+        {
+          "lod": 0,
+          "path": "Assets/Optimized/Models/M-15.glb",
+          "budget": 14000,
+          "bytes": 703676,
+          "sha256": "85fe0ee787884acdfd4586f7a07d1e2151e8bb25f2a4db8ff9b1164ff6ef9b12",
+          "dimensions": [
+            1.197029,
+            0.4051481,
+            0.4446621
+          ],
+          "vertices": 19288,
+          "triangles": 14102,
+          "geometryBytes": 701828,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 1,
+          "path": "Assets/Optimized/Meshes/M-15-LOD1.glb",
+          "budget": 6300,
+          "bytes": 368948,
+          "sha256": "abef7a30854106d55bbd999b1f7aa1a4ae32ccc97bc35b9df741f3de53c1b291",
+          "dimensions": [
+            1.197029,
+            0.4051481,
+            0.4446621
+          ],
+          "vertices": 10276,
+          "triangles": 6378,
+          "geometryBytes": 367100,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 2,
+          "path": "Assets/Optimized/Meshes/M-15-LOD2.glb",
+          "budget": 2520,
+          "bytes": 169104,
+          "sha256": "4866ef18a4cff0573e0e54c48ee521b35261913faae7eac0f75d150f35b93227",
+          "dimensions": [
+            1.197029,
+            0.4051481,
+            0.4446621
+          ],
+          "vertices": 4747,
+          "triangles": 2560,
+          "geometryBytes": 167264,
+          "dimensionDrift": 0.0
+        }
+      ],
+      "textureVariants": [
+        {
+          "path": "Assets/Optimized/Textures/e444ff03b420f0f9fa2607ab-normal.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": true,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 996172,
+          "sha256": "9afe73469ba84a2e204d548ab2cb5da3e24dad533b4494ea3b062e054188c711",
+          "roles": [
+            "normalTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/51b7e8395bb10a76535c788e-srgb.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 2183166,
+          "sha256": "9fb94593f2620aa53992d07f9c5554488955edc6ff1ab328b07788f05612ab24",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/69dc81ac0974bb819ac8ba7f-linear.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1492434,
+          "sha256": "1ad625b4c58ba035978f89db957ec8285ae709c2e00a4b975bebbdf45e0603d5",
+          "roles": [
+            "metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "fingerprint": "ac4ee50ee96538d676ee3af7cb28f1d27f9cf3b18983edb01ba94bfed41e0ab4",
+      "status": "Prefab généré, contrôle visuel requis",
+      "warnings": []
+    },
+    {
+      "id": "M-16",
+      "name": "Flywheel And Clutch",
+      "source": "Assets/Pieces/M-16_FlywheelAndClutch/c331e5633ce13d2cafd9ea4f434482ca.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 93299288,
+        "totalBytes": 93299288,
+        "meshes": 1,
+        "vertices": 978000,
+        "triangles": 1496676,
+        "sceneTriangles": 1496676,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 7628851,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 20000328,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 16412009,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          0.769446,
+          0.7928083,
+          1.1939293
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 49256112,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 45000,
+        "sourceHash": "93c6bfd64257b32603484f167bd07ce8dc72c0752b9459b8dd79dc67acd28e1b"
+      },
+      "image": "Assets/Pieces/M-16_FlywheelAndClutch/M-16_FlywheelAndClutch_target.jpg",
+      "audio": "Assets/Pieces/M-16_FlywheelAndClutch/page_21_M-16_Flywheel_and_Clutch.mp3",
+      "optimizedModel": "Assets/Optimized/Models/M-16.glb",
+      "optimizedPrefab": "Assets/Optimized/Prefabs/M-16.prefab",
+      "optimizedTriangles": 45706,
+      "reductionPercent": 96.95,
+      "dimensions": [
+        0.769446,
+        0.7928083,
+        1.1939293
+      ],
+      "sourceTriangles": 1496676,
+      "variants": [
+        {
+          "lod": 0,
+          "path": "Assets/Optimized/Models/M-16.glb",
+          "budget": 45000,
+          "bytes": 2300120,
+          "sha256": "8b25a0c817e2de1dd6a06c16ba9135a8d80349f3f07a7ca864afe6d4527aa6cd",
+          "dimensions": [
+            0.769446,
+            0.7928083,
+            1.1939293
+          ],
+          "vertices": 63251,
+          "triangles": 45706,
+          "geometryBytes": 2298268,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 1,
+          "path": "Assets/Optimized/Meshes/M-16-LOD1.glb",
+          "budget": 20250,
+          "bytes": 1175568,
+          "sha256": "23fb7640fbfa552851629437686b4eea6f85bfbe56479ad9a037596340e96a44",
+          "dimensions": [
+            0.769446,
+            0.7928083,
+            1.1939293
+          ],
+          "vertices": 32828,
+          "triangles": 20537,
+          "geometryBytes": 1173718,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 2,
+          "path": "Assets/Optimized/Meshes/M-16-LOD2.glb",
+          "budget": 8100,
+          "bytes": 538940,
+          "sha256": "885f0d43dcab3ea56ae0a9fb4bdf3fc11ed528483b36a89fc04a021fb25df216",
+          "dimensions": [
+            0.769446,
+            0.7928083,
+            1.1939293
+          ],
+          "vertices": 15255,
+          "triangles": 8156,
+          "geometryBytes": 537096,
+          "dimensionDrift": 0.0
+        }
+      ],
+      "textureVariants": [
+        {
+          "path": "Assets/Optimized/Textures/19cd669f030988f9683d3964-normal.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": true,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 956450,
+          "sha256": "ec7110a1e7bc2cfc6304a586885244d266663759e8006d2073455206232c3109",
+          "roles": [
+            "normalTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/18c10611ceb4e23884e46761-srgb.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1878358,
+          "sha256": "107457382909a5dc30ec6b2fcd87626eb17fd6bdd81a2ff11fb66458a320c463",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/2a60814cb5c59886eaebf12e-linear.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1877543,
+          "sha256": "1085f049fc747505e110434f2a11af03f57e7d1094af4295beb1e0c24cb7dd20",
+          "roles": [
+            "metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "fingerprint": "e04829a2dee139475db10720b6a45e45f9ccacee6c2f1d452da5ed0a3d873035",
+      "status": "Prefab généré, contrôle visuel requis",
+      "warnings": []
+    },
+    {
+      "id": "M-17",
+      "name": "Gearbox",
+      "source": "Assets/Pieces/M-17_Gearbox/43a1cca8dd48ca0bc90ed13d2e43b7b5.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 90184988,
+        "totalBytes": 90184988,
+        "meshes": 1,
+        "vertices": 914010,
+        "triangles": 1499640,
+        "sceneTriangles": 1499640,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 10418875,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 21770142,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 10749981,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.111284,
+          0.5919032,
+          0.8596662
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 47244000,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 60000,
+        "sourceHash": "96cd62d20e799304819c6c1675bf878f5c4d17346363410fd5d3c1a73cc9d74c"
+      },
+      "image": "Assets/Pieces/M-17_Gearbox/M-17_Gearbox_target.jpg",
+      "audio": "Assets/Pieces/M-17_Gearbox/page_21_M-17_Gearbox.mp3",
+      "optimizedModel": "Assets/Optimized/Models/M-17.glb",
+      "optimizedPrefab": "Assets/Optimized/Prefabs/M-17.prefab",
+      "optimizedTriangles": 61077,
+      "reductionPercent": 95.93,
+      "dimensions": [
+        1.111284,
+        0.5919032,
+        0.8596662
+      ],
+      "sourceTriangles": 1499640,
+      "variants": [
+        {
+          "lod": 0,
+          "path": "Assets/Optimized/Models/M-17.glb",
+          "budget": 60000,
+          "bytes": 3174424,
+          "sha256": "45f9f3da01f0fe3180f572d756d90be6c70ee2ec31486b3a9fab18eaef9524ad",
+          "dimensions": [
+            1.111284,
+            0.5919032,
+            0.8596662
+          ],
+          "vertices": 76239,
+          "triangles": 61077,
+          "geometryBytes": 3172572,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 1,
+          "path": "Assets/Optimized/Meshes/M-17-LOD1.glb",
+          "budget": 27000,
+          "bytes": 1433000,
+          "sha256": "d3fe1d24e755fa42f4aba0d2a46bc38b8b2a9a9c2a75834459bdff1dfbc59473",
+          "dimensions": [
+            1.111284,
+            0.5919032,
+            0.8596662
+          ],
+          "vertices": 39696,
+          "triangles": 26813,
+          "geometryBytes": 1431150,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 2,
+          "path": "Assets/Optimized/Meshes/M-17-LOD2.glb",
+          "budget": 10800,
+          "bytes": 659576,
+          "sha256": "a99e13d5d40283b1dacd93d9b74bc947da476cbed64024dd0bbfc0ecf1daf807",
+          "dimensions": [
+            1.111284,
+            0.5919032,
+            0.8596662
+          ],
+          "vertices": 18522,
+          "triangles": 10838,
+          "geometryBytes": 657732,
+          "dimensionDrift": 0.0
+        }
+      ],
+      "textureVariants": [
+        {
+          "path": "Assets/Optimized/Textures/dfe40ecee5c4c89b2baca23a-normal.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": true,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1268961,
+          "sha256": "71385510ba2ffab8fc7c1d3677ba4612a09d90315a3888af67936d53e49fbb3e",
+          "roles": [
+            "normalTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/ba80af4698530d3e0807057b-srgb.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 2243039,
+          "sha256": "ac04007e94a4940797556b7e119ce4be97803cd2a9ade66a9310f62f99456c15",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/1073a39930f9b187f1785d96-linear.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1099465,
+          "sha256": "c7f5dd7a7485050fe1cbaf269849afe136b0834ac57d9d982c0289654f148c9b",
+          "roles": [
+            "metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "fingerprint": "f3f4f0fb75a66eab9a4faf040748f707e6bbfefa41c54098bc83e5e2c667dcef",
+      "status": "Prefab généré, contrôle visuel requis",
+      "warnings": []
+    },
+    {
+      "id": "V-01",
+      "name": "Front Axle",
+      "source": "Assets/Pieces/V-01_FrontAxle/double_wishbone_and_live_axle_suspension.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 86032968,
+        "totalBytes": 86032968,
+        "meshes": 66,
+        "vertices": 1885732,
+        "triangles": 2527158,
+        "sceneTriangles": 2527158,
+        "submeshes": 66,
+        "materials": 11,
+        "textures": 0,
+        "images": [],
+        "dimensions": [
+          4.2897266,
+          1.6305674,
+          5.2872797
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 66,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 85968120,
+        "rgbaMipBytes": 0,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 60000,
+        "sourceHash": "cd3ff07b664d7a977df36d31eac2d485ec2f7ece00de885efeb693099bc10c25"
+      },
+      "image": "Assets/Pieces/V-01_FrontAxle/V-01_FrontAxle.png",
+      "audio": "Assets/Pieces/V-01_FrontAxle/page_01_V-01_Front_Axle.mp3",
+      "optimizedModel": "Assets/Optimized/Models/V-01.glb",
+      "optimizedPrefab": "Assets/Optimized/Prefabs/V-01.prefab",
+      "optimizedTriangles": 59890,
+      "reductionPercent": 97.63,
+      "dimensions": [
+        4.2897264,
+        1.6305674,
+        5.2872797
+      ],
+      "sourceTriangles": 2527158,
+      "variants": [
+        {
+          "lod": 0,
+          "path": "Assets/Optimized/Models/V-01.glb",
+          "budget": 60000,
+          "bytes": 3552100,
+          "sha256": "1a6dc18dba8ad65e5e2e6124e360e9cc3c2edc928f9ac1490614d9b9cfdc4860",
+          "dimensions": [
+            4.2897264,
+            1.6305674,
+            5.2872797
+          ],
+          "vertices": 104727,
+          "triangles": 59890,
+          "geometryBytes": 3485684,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 1,
+          "path": "Assets/Optimized/Meshes/V-01-LOD1.glb",
+          "budget": 27000,
+          "bytes": 1802484,
+          "sha256": "46bf0115f9140db3997da78cdbb28f7ea3b1239b782ff48ae5c64a52d0db5dd9",
+          "dimensions": [
+            4.2897264,
+            1.6305674,
+            5.2872797
+          ],
+          "vertices": 52572,
+          "triangles": 27012,
+          "geometryBytes": 1736272,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 2,
+          "path": "Assets/Optimized/Meshes/V-01-LOD2.glb",
+          "budget": 10800,
+          "bytes": 800012,
+          "sha256": "b6f4cf0e6067e2971a0c34a04c3752b01e9ef410d0b04ddc1e36f26ce985b82b",
+          "dimensions": [
+            4.2897264,
+            1.6305674,
+            5.2872797
+          ],
+          "vertices": 22079,
+          "triangles": 10799,
+          "geometryBytes": 734042,
+          "dimensionDrift": 0.0
+        }
+      ],
+      "textureVariants": [],
+      "fingerprint": "58f6699692e2f096f2c69c6c8aa3016ae549665537f60c84b729a1221a871dfc",
+      "status": "Prefab généré, contrôle visuel requis",
+      "warnings": []
+    },
+    {
+      "id": "V-06",
+      "name": "Complete Wheel",
+      "source": "Assets/Pieces/V-06_CompleteWheel/scene.gltf",
+      "before": {
+        "format": "GLTF",
+        "fileBytes": 4643,
+        "totalBytes": 8422905,
+        "meshes": 1,
+        "vertices": 9507,
+        "triangles": 15591,
+        "sceneTriangles": 15591,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "textures/Chiron_wheelsShdr_baseColor.png",
+            "encoding": "png",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 2733763,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "textures/Chiron_wheelsShdr_metallicRoughness.png",
+            "encoding": "png",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 2831127,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          },
+          {
+            "name": "textures/Chiron_wheelsShdr_normal.png",
+            "encoding": "png",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 2209944,
+            "roles": [
+              "normalTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          25.591568,
+          65.2290344,
+          65.2292252
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 643428,
+        "rgbaMipBytes": 67108864,
+        "materialExtensions": [],
+        "alphaMaterials": 0,
+        "complexity": "Légère",
+        "target": 16000,
+        "sourceHash": "f391d9d6a53211787e835ee78dece645170ecea91fade20b459b7dfb9cbc6fed"
+      },
+      "image": "Assets/Pieces/V-06_CompleteWheel/V-06_CompleteWheel.png",
+      "audio": "Assets/Pieces/V-06_CompleteWheel/page_06_V-06_Complete_Wheel.mp3",
+      "optimizedModel": "Assets/Optimized/Models/V-06.glb",
+      "optimizedPrefab": "Assets/Optimized/Prefabs/V-06.prefab",
+      "optimizedTriangles": 15591,
+      "reductionPercent": 0.0,
+      "dimensions": [
+        25.591568,
+        65.2290344,
+        65.2292252
+      ],
+      "sourceTriangles": 15591,
+      "variants": [
+        {
+          "lod": 0,
+          "path": "Assets/Optimized/Models/V-06.glb",
+          "budget": 16000,
+          "bytes": 645860,
+          "sha256": "97ebdcba2532ae986becbce7776716feb2bef111d44ed36b53e6b17500ca6382",
+          "dimensions": [
+            25.591568,
+            65.2290344,
+            65.2292252
+          ],
+          "vertices": 9507,
+          "triangles": 15591,
+          "geometryBytes": 643428,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 1,
+          "path": "Assets/Optimized/Meshes/V-06-LOD1.glb",
+          "budget": 7016,
+          "bytes": 322044,
+          "sha256": "83bc27ef46cd2391c54ece9fdd10a065f569ba3e6b5d8aae59660a468a30b63f",
+          "dimensions": [
+            25.591568,
+            65.2290344,
+            65.2292252
+          ],
+          "vertices": 5781,
+          "triangles": 7021,
+          "geometryBytes": 319614,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 2,
+          "path": "Assets/Optimized/Meshes/V-06-LOD2.glb",
+          "budget": 2806,
+          "bytes": 158076,
+          "sha256": "b89d3115d821a19308e5532e7e952f97781e2068d44351a3560c65c131c56072",
+          "dimensions": [
+            25.591568,
+            65.2290344,
+            65.2292252
+          ],
+          "vertices": 2891,
+          "triangles": 2813,
+          "geometryBytes": 155646,
+          "dimensionDrift": 0.0
+        }
+      ],
+      "textureVariants": [
+        {
+          "path": "Assets/Optimized/Textures/e843a8d1d156052d03e0ad61-srgb.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 788217,
+          "sha256": "2fe7435b493097fff19907c7db1c3f50b7e87dea5878a7bde86b87df254da939",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/d0bf3e9b6b1b1462c981acea-linear.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 970424,
+          "sha256": "4859f20b8f6663b39e12ac3b4476906f3172fa70b530e346b8404f406fcad40e",
+          "roles": [
+            "metallicRoughnessTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/57f87526855ccb42dbf354ff-normal.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": true,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1439701,
+          "sha256": "c7e0c1ce096b0424a577fa3db153c82d6d1f5f401b61533442fa6f65c8c894f8",
+          "roles": [
+            "normalTexture"
+          ]
+        }
+      ],
+      "fingerprint": "f05b835654973313fd9213bebce3c81e9846685fc0469b69a2f460fb8b6fefa9",
+      "status": "Prefab généré, contrôle visuel requis",
+      "warnings": []
+    },
+    {
+      "id": "V-07",
+      "name": "Sport Seat",
+      "source": "Assets/Pieces/V-07_SportSeat/scene.gltf",
+      "before": {
+        "format": "GLTF",
+        "fileBytes": 5648,
+        "totalBytes": 10187021,
+        "meshes": 1,
+        "vertices": 63515,
+        "triangles": 114052,
+        "sceneTriangles": 114052,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 2,
+        "images": [
+          {
+            "name": "textures/Leather_Fabric_-_Black_70_baseColor.jpeg",
+            "encoding": "jpg",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 1551506,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "textures/Leather_Fabric_-_Black_70_metallicRoughness.png",
+            "encoding": "png",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 3196283,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          0.7892504,
+          1.0006585,
+          0.6491052
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 5433584,
+        "rgbaMipBytes": 44739243,
+        "materialExtensions": [],
+        "alphaMaterials": 0,
+        "complexity": "Moyenne",
+        "target": 45000,
+        "sourceHash": "2953082c87b77a67b6aed68a7748b3a451e87a37a42f248f3d92ed3d31560177"
+      },
+      "image": "Assets/Pieces/V-07_SportSeat/V-07_SportSeat.png",
+      "audio": "Assets/Pieces/V-07_SportSeat/page_07_V-07_Sport_Seat.mp3",
+      "optimizedModel": "Assets/Optimized/Models/V-07.glb",
+      "optimizedPrefab": "Assets/Optimized/Prefabs/V-07.prefab",
+      "optimizedTriangles": 44914,
+      "reductionPercent": 60.62,
+      "dimensions": [
+        0.7892504,
+        1.0006585,
+        0.6491052
+      ],
+      "sourceTriangles": 114052,
+      "variants": [
+        {
+          "lod": 0,
+          "path": "Assets/Optimized/Models/V-07.glb",
+          "budget": 45000,
+          "bytes": 2731748,
+          "sha256": "c9e6ec1d333b66934fe85519068a303256114a913691c0eb92e7403c8914e98d",
+          "dimensions": [
+            0.7892504,
+            1.0006585,
+            0.6491052
+          ],
+          "vertices": 38427,
+          "triangles": 44914,
+          "geometryBytes": 2728812,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 1,
+          "path": "Assets/Optimized/Meshes/V-07-LOD1.glb",
+          "budget": 20250,
+          "bytes": 1841368,
+          "sha256": "844077efda6a624e7bb0db901622e1ac9f57c8989338e2de493154b7014c8872",
+          "dimensions": [
+            0.7892504,
+            1.0006585,
+            0.6491052
+          ],
+          "vertices": 26855,
+          "triangles": 19952,
+          "geometryBytes": 1838432,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 2,
+          "path": "Assets/Optimized/Meshes/V-07-LOD2.glb",
+          "budget": 8100,
+          "bytes": 1056812,
+          "sha256": "815bc5ee3f665f2b710802f282b62eb81f2b0876e570ed81badaa226aa891d39",
+          "dimensions": [
+            0.7892504,
+            1.0006585,
+            0.6491052
+          ],
+          "vertices": 15697,
+          "triangles": 8212,
+          "geometryBytes": 1053880,
+          "dimensionDrift": 0.0
+        }
+      ],
+      "textureVariants": [
+        {
+          "path": "Assets/Optimized/Textures/5ef06c6fa0a920ed66e2853b-srgb.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1041973,
+          "sha256": "a48e0c8c0b4b3b80ddba68ece31cb5b8bac3c709c8aafef27e6df488e53a2ac2",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/de63cdbd7498bb14b36b4699-linear.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1325864,
+          "sha256": "511e87a68422030ccfde56cb7c434b6b00833f5a08d447b781849ffcdef4f567",
+          "roles": [
+            "metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "fingerprint": "a3016bbbe6d7bdf64ff087f80a130c47b73c742fcfe95bd7588ade94e63f1d82",
+      "status": "Prefab généré, contrôle visuel requis",
+      "warnings": []
+    },
+    {
+      "id": "V-08",
+      "name": "Dashboard",
+      "source": "Assets/Pieces/V-08_Dashboard/e04b21e9c38f20f23393ad87122c8e4d.glb",
+      "before": {
+        "format": "GLB",
+        "fileBytes": 82856792,
+        "totalBytes": 82856792,
+        "meshes": 1,
+        "vertices": 902078,
+        "triangles": 1499374,
+        "sceneTriangles": 1499374,
+        "submeshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "images": [
+          {
+            "name": "texture_pbr_20250901_normal",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 5457885,
+            "roles": [
+              "normalTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 16301076,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+            "encoding": "png",
+            "width": 4096,
+            "height": 4096,
+            "bytes": 14236858,
+            "roles": [
+              "metallicRoughnessTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          1.061492,
+          0.6351622,
+          0.8610452
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 1,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 46858984,
+        "rgbaMipBytes": 268435456,
+        "materialExtensions": [
+          "KHR_materials_specular"
+        ],
+        "alphaMaterials": 0,
+        "complexity": "Critique",
+        "target": 50000,
+        "sourceHash": "6419462c2d6a07b2cae989f71f326cbe466d9bebc707d0632c7d124c6b5e0519"
+      },
+      "image": "Assets/Pieces/V-08_Dashboard/V-08_Dashboard.png",
+      "audio": "Assets/Pieces/V-08_Dashboard/page_07_V-08_Dashboard.mp3",
+      "optimizedModel": "Assets/Optimized/Models/V-08.glb",
+      "optimizedPrefab": "Assets/Optimized/Prefabs/V-08.prefab",
+      "optimizedTriangles": 49542,
+      "reductionPercent": 96.7,
+      "dimensions": [
+        1.061492,
+        0.6351622,
+        0.8610452
+      ],
+      "sourceTriangles": 1499374,
+      "variants": [
+        {
+          "lod": 0,
+          "path": "Assets/Optimized/Models/V-08.glb",
+          "budget": 50000,
+          "bytes": 2039936,
+          "sha256": "7bcc2dfe455c6f58177232ec6cf272d6538135385b0fd8a757f5df354fa30eec",
+          "dimensions": [
+            1.061492,
+            0.6351622,
+            0.8610452
+          ],
+          "vertices": 54401,
+          "triangles": 49542,
+          "geometryBytes": 2038084,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 1,
+          "path": "Assets/Optimized/Meshes/V-08-LOD1.glb",
+          "budget": 22500,
+          "bytes": 1085320,
+          "sha256": "55531cd888eac02975bc96d9bcdacf6e57a9179dbd640bee687ba6cec71510e3",
+          "dimensions": [
+            1.061492,
+            0.6351622,
+            0.8610452
+          ],
+          "vertices": 29582,
+          "triangles": 22808,
+          "geometryBytes": 1083472,
+          "dimensionDrift": 0.0
+        },
+        {
+          "lod": 2,
+          "path": "Assets/Optimized/Meshes/V-08-LOD2.glb",
+          "budget": 9000,
+          "bytes": 496536,
+          "sha256": "91890d984388cf0bddb031de6bb0b0d5cf83bef6e6820264c749eecd769ff800",
+          "dimensions": [
+            1.061492,
+            0.6351622,
+            0.8610452
+          ],
+          "vertices": 13780,
+          "triangles": 8955,
+          "geometryBytes": 494690,
+          "dimensionDrift": 0.0
+        }
+      ],
+      "textureVariants": [
+        {
+          "path": "Assets/Optimized/Textures/d86ef11f50f3b3c59d9fe3e5-normal.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": true,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 602948,
+          "sha256": "a26cd05fc3aa89acabbf31c7d881a9713efc37dd1c2a8550904af6f40851da94",
+          "roles": [
+            "normalTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/f111bb956e174c20be966fcb-srgb.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1972105,
+          "sha256": "d2ae5d4d7d92615a1e9b8ecba05b5bbb0e5a038e5ab7310cfe3150f339d1fd79",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/cbc2649adc506247dd1b1f66-linear.png",
+          "width": 1024,
+          "height": 1024,
+          "maxSize": 1024,
+          "srgb": false,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1745006,
+          "sha256": "4ac1bbcd8071d1f9d1a0f29ad10f9d48b6ff8b2bd2a9e7122bd287b27aee1aa4",
+          "roles": [
+            "metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "fingerprint": "0067ded3c6c895d9628718396d366f40735d05544eecaff5092f0268c6b0c054",
+      "status": "Prefab généré, contrôle visuel requis",
+      "warnings": []
+    },
+    {
+      "id": "VehicleOverview",
+      "name": "Vehicle Overview",
+      "source": "Assets/Pieces/VehicleOverview/scene.gltf",
+      "before": {
+        "format": "GLTF",
+        "fileBytes": 47678,
+        "totalBytes": 9716770,
+        "meshes": 27,
+        "vertices": 215950,
+        "triangles": 220600,
+        "sceneTriangles": 220600,
+        "submeshes": 27,
+        "materials": 19,
+        "textures": 6,
+        "images": [
+          {
+            "name": "textures/lavoiturecsr2_badge__env_50_spec_baseColor.png",
+            "encoding": "png",
+            "width": 512,
+            "height": 512,
+            "bytes": 56338,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "textures/lavoiturecsr2_grille1__env_50_spec_baseColor.png",
+            "encoding": "png",
+            "width": 128,
+            "height": 128,
+            "bytes": 5472,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "textures/lavoiturecsr2_grille2__env_50_spec_baseColor.png",
+            "encoding": "png",
+            "width": 256,
+            "height": 256,
+            "bytes": 2968,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "textures/lavoiturecsr2_grille3__env_50_spec_baseColor.png",
+            "encoding": "png",
+            "width": 64,
+            "height": 64,
+            "bytes": 1149,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "textures/lavoiturecsr2_textured2a__spec_baseColor.png",
+            "encoding": "png",
+            "width": 32,
+            "height": 32,
+            "bytes": 96,
+            "roles": [
+              "baseColorTexture"
+            ]
+          },
+          {
+            "name": "textures/lavoiturecsr2_wheel__env_50_spec_baseColor.png",
+            "encoding": "png",
+            "width": 512,
+            "height": 512,
+            "bytes": 45469,
+            "roles": [
+              "baseColorTexture"
+            ]
+          }
+        ],
+        "dimensions": [
+          94.4627991,
+          54.3033981,
+          212.5272064
+        ],
+        "animations": 0,
+        "skins": 0,
+        "meshInstances": 27,
+        "repeatedInstances": 0,
+        "duplicateMeshes": 0,
+        "geometryBytes": 9557600,
+        "rgbaMipBytes": 3260416,
+        "materialExtensions": [],
+        "alphaMaterials": 4,
+        "complexity": "Élevée",
+        "target": 125000,
+        "sourceHash": "c131a8bcb58e0e0cb7ebda31398f76aa7a24206b1c0e86cbf9b25c82a9b3970e"
+      },
+      "image": "Assets/Pieces/VehicleOverview/VehicleOverview.png",
+      "audio": "Assets/Pieces/VehicleOverview/VehicleOverview.mp3",
+      "optimizedModel": "Assets/Optimized/Models/VehicleOverview.glb",
+      "optimizedPrefab": "Assets/Optimized/Prefabs/VehicleOverview.prefab",
+      "optimizedTriangles": 125398,
+      "reductionPercent": 43.16,
+      "dimensions": [
+        94.4533997,
+        54.3033981,
+        212.5272064
+      ],
+      "sourceTriangles": 220600,
+      "variants": [
+        {
+          "lod": 0,
+          "path": "Assets/Optimized/Models/VehicleOverview.glb",
+          "budget": 125000,
+          "bytes": 5541176,
+          "sha256": "74da62131bcc4b1e7ba2bca246f27c2f67e6c5b48346d6d977685900f71c91da",
+          "dimensions": [
+            94.4533997,
+            54.3033981,
+            212.5272064
+          ],
+          "vertices": 148797,
+          "triangles": 125398,
+          "geometryBytes": 5513892,
+          "dimensionDrift": 0.0001
+        },
+        {
+          "lod": 1,
+          "path": "Assets/Optimized/Meshes/VehicleOverview-LOD1.glb",
+          "budget": 56250,
+          "bytes": 2868840,
+          "sha256": "47b74705834b0fbc202c91105d5bed1c5afdde84b60d9b929bec5b4812edcaca",
+          "dimensions": [
+            94.4533997,
+            54.3033981,
+            212.5272064
+          ],
+          "vertices": 78268,
+          "triangles": 56175,
+          "geometryBytes": 2841626,
+          "dimensionDrift": 0.0001
+        },
+        {
+          "lod": 2,
+          "path": "Assets/Optimized/Meshes/VehicleOverview-LOD2.glb",
+          "budget": 22500,
+          "bytes": 1305672,
+          "sha256": "a1673eb7a9e7f9c2f46756347e570a50aa3b2a072348c9b7d905d512eaed404a",
+          "dimensions": [
+            94.4533997,
+            54.3033981,
+            212.5272064
+          ],
+          "vertices": 35727,
+          "triangles": 22548,
+          "geometryBytes": 1278552,
+          "dimensionDrift": 0.0001
+        }
+      ],
+      "textureVariants": [
+        {
+          "path": "Assets/Optimized/Textures/d2c56474b5e4f3c996a5cbf1-srgb.png",
+          "width": 512,
+          "height": 512,
+          "maxSize": 2048,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 56338,
+          "sha256": "727bc0a2edabe6a2332bf87a626f2585c982c321f7130e90c5141b1de8b68a34",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/992def86ba3b7367eed61981-srgb.png",
+          "width": 128,
+          "height": 128,
+          "maxSize": 2048,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 5472,
+          "sha256": "243e0c86b3804217593d6fe3645c2d96838e2e759cd475a15a6c968362f6d6d3",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/19173ea8c8ee99c1512fa4ba-srgb.png",
+          "width": 256,
+          "height": 256,
+          "maxSize": 2048,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 2968,
+          "sha256": "067c1532ea740236ea617f3630c0329426c5d212c656b5d7d28670fdab94672b",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/a9becf3380c926a3fcf96ac4-srgb.png",
+          "width": 64,
+          "height": 64,
+          "maxSize": 2048,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 1149,
+          "sha256": "cd0faf12176e9e690059ebf0ea50b193863fc4291e41ce01cdc84b821ba471f3",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/4bb5ba1e353f4fdc9e3bcb2a-srgb.png",
+          "width": 32,
+          "height": 32,
+          "maxSize": 2048,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 96,
+          "sha256": "63d1b24fb23cd94bd15f2e3fe7af5d6505accb012fab42d6951b72b2ecbf9678",
+          "roles": [
+            "baseColorTexture"
+          ]
+        },
+        {
+          "path": "Assets/Optimized/Textures/f0b3958b922c89d5fcdeaaaa-srgb.png",
+          "width": 512,
+          "height": 512,
+          "maxSize": 2048,
+          "srgb": true,
+          "normal": false,
+          "wrapU": 10497,
+          "wrapV": 10497,
+          "mag": 9729,
+          "minFilter": 9987,
+          "bytes": 45469,
+          "sha256": "b822b16c232e00be5611ce6e136db948011f8f02e8c968285f477a631901be95",
+          "roles": [
+            "baseColorTexture"
+          ]
+        }
+      ],
+      "fingerprint": "10926d3ac68f3e887fa5fa31187cbc09f3bab49c47b2adceeefe6f869bb46ba4",
+      "status": "Prefab généré, contrôle visuel requis",
+      "warnings": []
+    }
+  ]
+}

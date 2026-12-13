@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "id": "V-07",
+  "fingerprint": "a3016bbbe6d7bdf64ff087f80a130c47b73c742fcfe95bd7588ade94e63f1d82",
+  "sourceHash": "2953082c87b77a67b6aed68a7748b3a451e87a37a42f248f3d92ed3d31560177",
+  "toolkitHash": "017d7017fcc1d1b79af62adeffb005db22b5636bfb88255eb984dfaa6a1e33db",
+  "before": {
+    "format": "GLTF",
+    "fileBytes": 5648,
+    "totalBytes": 10187021,
+    "meshes": 1,
+    "vertices": 63515,
+    "triangles": 114052,
+    "sceneTriangles": 114052,
+    "submeshes": 1,
+    "materials": 1,
+    "textures": 2,
+    "images": [
+      {
+        "name": "textures/Leather_Fabric_-_Black_70_baseColor.jpeg",
+        "encoding": "jpg",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 1551506,
+        "roles": [
+          "baseColorTexture"
+        ]
+      },
+      {
+        "name": "textures/Leather_Fabric_-_Black_70_metallicRoughness.png",
+        "encoding": "png",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3196283,
+        "roles": [
+          "metallicRoughnessTexture"
+        ]
+      }
+    ],
+    "dimensions": [
+      0.7892504,
+      1.0006585,
+      0.6491052
+    ],
+    "animations": 0,
+    "skins": 0,
+    "meshInstances": 1,
+    "repeatedInstances": 0,
+    "duplicateMeshes": 0,
+    "geometryBytes": 5433584,
+    "rgbaMipBytes": 44739243,
+    "materialExtensions": [],
+    "alphaMaterials": 0,
+    "complexity": "Moyenne",
+    "target": 45000
+  },
+  "variants": [
+    {
+      "lod": 0,
+      "path": "Assets/Optimized/Models/V-07.glb",
+      "budget": 45000,
+      "bytes": 2731748,
+      "sha256": "c9e6ec1d333b66934fe85519068a303256114a913691c0eb92e7403c8914e98d",
+      "dimensions": [
+        0.7892504,
+        1.0006585,
+        0.6491052
+      ],
+      "vertices": 38427,
+      "triangles": 44914,
+      "geometryBytes": 2728812,
+      "dimensionDrift": 0.0
+    },
+    {
+      "lod": 1,
+      "path": "Assets/Optimized/Meshes/V-07-LOD1.glb",
+      "budget": 20250,
+      "bytes": 1841368,
+      "sha256": "844077efda6a624e7bb0db901622e1ac9f57c8989338e2de493154b7014c8872",
+      "dimensions": [
+        0.7892504,
+        1.0006585,
+        0.6491052
+      ],
+      "vertices": 26855,
+      "triangles": 19952,
+      "geometryBytes": 1838432,
+      "dimensionDrift": 0.0
+    },
+    {
+      "lod": 2,
+      "path": "Assets/Optimized/Meshes/V-07-LOD2.glb",
+      "budget": 8100,
+      "bytes": 1056812,
+      "sha256": "815bc5ee3f665f2b710802f282b62eb81f2b0876e570ed81badaa226aa891d39",
+      "dimensions": [
+        0.7892504,
+        1.0006585,
+        0.6491052
+      ],
+      "vertices": 15697,
+      "triangles": 8212,
+      "geometryBytes": 1053880,
+      "dimensionDrift": 0.0
+    }
+  ],
+  "textureVariants": [
+    {
+      "path": "Assets/Optimized/Textures/5ef06c6fa0a920ed66e2853b-srgb.png",
+      "width": 1024,
+      "height": 1024,
+      "maxSize": 1024,
+      "srgb": true,
+      "normal": false,
+      "wrapU": 10497,
+      "wrapV": 10497,
+      "mag": 9729,
+      "minFilter": 9987,
+      "bytes": 1041973,
+      "sha256": "a48e0c8c0b4b3b80ddba68ece31cb5b8bac3c709c8aafef27e6df488e53a2ac2",
+      "roles": [
+        "baseColorTexture"
+      ]
+    },
+    {
+      "path": "Assets/Optimized/Textures/de63cdbd7498bb14b36b4699-linear.png",
+      "width": 1024,
+      "height": 1024,
+      "maxSize": 1024,
+      "srgb": false,
+      "normal": false,
+      "wrapU": 10497,
+      "wrapV": 10497,
+      "mag": 9729,
+      "minFilter": 9987,
+      "bytes": 1325864,
+      "sha256": "511e87a68422030ccfde56cb7c434b6b00833f5a08d447b781849ffcdef4f567",
+      "roles": [
+        "metallicRoughnessTexture"
+      ]
+    }
+  ],
+  "optimizedBytes": 7997765,
+  "status": "Contrôle visuel requis",
+  "warnings": []
+}

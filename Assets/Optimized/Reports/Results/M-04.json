@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "id": "M-04",
+  "fingerprint": "3056115d28041bcd2b69c68f87fc2e1d146780cd6d9b71d1d3f37389451fc7bc",
+  "sourceHash": "2a4115b08ed52274c2206e8566ca430d8b9ff175b26ea8d92ec13b3d492303d4",
+  "toolkitHash": "2af2222546865faa3525d7f9de8897636924ceb2ad169caa9565847b71246965",
+  "before": {
+    "format": "GLB",
+    "fileBytes": 76845932,
+    "totalBytes": 76845932,
+    "meshes": 1,
+    "vertices": 860830,
+    "triangles": 1500000,
+    "sceneTriangles": 1500000,
+    "submeshes": 1,
+    "materials": 1,
+    "textures": 3,
+    "images": [
+      {
+        "name": "texture_pbr_20250901_normal",
+        "encoding": "png",
+        "width": 4096,
+        "height": 4096,
+        "bytes": 6447499,
+        "roles": [
+          "normalTexture"
+        ]
+      },
+      {
+        "name": "texture_pbr_20250901",
+        "encoding": "png",
+        "width": 4096,
+        "height": 4096,
+        "bytes": 15788357,
+        "roles": [
+          "baseColorTexture"
+        ]
+      },
+      {
+        "name": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+        "encoding": "png",
+        "width": 4096,
+        "height": 4096,
+        "bytes": 9061527,
+        "roles": [
+          "metallicRoughnessTexture"
+        ]
+      }
+    ],
+    "dimensions": [
+      1.199463,
+      0.2138011,
+      0.2101751
+    ],
+    "animations": 0,
+    "skins": 0,
+    "meshInstances": 1,
+    "repeatedInstances": 0,
+    "duplicateMeshes": 0,
+    "geometryBytes": 45546560,
+    "rgbaMipBytes": 268435456,
+    "materialExtensions": [
+      "KHR_materials_specular"
+    ],
+    "alphaMaterials": 0,
+    "complexity": "Critique",
+    "target": 30000
+  },
+  "variants": [
+    {
+      "lod": 0,
+      "path": "Assets/Optimized/Models/M-04.glb",
+      "budget": 30000,
+      "bytes": 1472876,
+      "sha256": "b4b82d3fe504d28aa8e71e7be14f1148caab0282d46155a19ef3442a548277de",
+      "dimensions": [
+        1.199463,
+        0.2138011,
+        0.2101751
+      ],
+      "vertices": 40324,
+      "triangles": 30109,
+      "geometryBytes": 1471022,
+      "dimensionDrift": 0.0
+    },
+    {
+      "lod": 1,
+      "path": "Assets/Optimized/Meshes/M-04-LOD1.glb",
+      "budget": 13500,
+      "bytes": 774544,
+      "sha256": "ccd3d7d26d378517eaa33a9497d7e4e55699e61581f31c3242c894d9ab9540a1",
+      "dimensions": [
+        1.199463,
+        0.2138011,
+        0.2101751
+      ],
+      "vertices": 21583,
+      "triangles": 13673,
+      "geometryBytes": 772694,
+      "dimensionDrift": 0.0
+    },
+    {
+      "lod": 2,
+      "path": "Assets/Optimized/Meshes/M-04-LOD2.glb",
+      "budget": 5400,
+      "bytes": 341812,
+      "sha256": "9f4b51c6de31747a7da1f9c576063bbd223bbfaec46ee1727a4723130fef2548",
+      "dimensions": [
+        1.199463,
+        0.2138011,
+        0.2101751
+      ],
+      "vertices": 9625,
+      "triangles": 5328,
+      "geometryBytes": 339968,
+      "dimensionDrift": 0.0
+    }
+  ],
+  "textureVariants": [
+    {
+      "path": "Assets/Optimized/Textures/ea10e1b6965cd41e01f5e040-normal.png",
+      "width": 1024,
+      "height": 1024,
+      "maxSize": 1024,
+      "srgb": false,
+      "normal": true,
+      "wrapU": 10497,
+      "wrapV": 10497,
+      "mag": 9729,
+      "minFilter": 9987,
+      "bytes": 886669,
+      "sha256": "2df174c631431f76bbb65a3c42dab07c2ec1210cdc9deddb5d974a6ff25c86a2",
+      "roles": [
+        "normalTexture"
+      ]
+    },
+    {
+      "path": "Assets/Optimized/Textures/1c8b41cdd65b376fff0c8967-srgb.png",
+      "width": 1024,
+      "height": 1024,
+      "maxSize": 1024,
+      "srgb": true,
+      "normal": false,
+      "wrapU": 10497,
+      "wrapV": 10497,
+      "mag": 9729,
+      "minFilter": 9987,
+      "bytes": 2076617,
+      "sha256": "33385a92083a6fa04b8b7b3fe187617e8b4e2fa0235e6a9b0f37ad0f4bdc08fc",
+      "roles": [
+        "baseColorTexture"
+      ]
+    },
+    {
+      "path": "Assets/Optimized/Textures/f9b7d602767fd3b177665a0b-linear.png",
+      "width": 1024,
+      "height": 1024,
+      "maxSize": 1024,
+      "srgb": false,
+      "normal": false,
+      "wrapU": 10497,
+      "wrapV": 10497,
+      "mag": 9729,
+      "minFilter": 9987,
+      "bytes": 1118251,
+      "sha256": "30f069dc7067469acd5057a061d4a2ebb19b80ceb2a6f6e2856d9af6056efb86",
+      "roles": [
+        "metallicRoughnessTexture"
+      ]
+    }
+  ],
+  "optimizedBytes": 6670769,
+  "status": "Contrôle visuel requis",
+  "warnings": []
+}

@@ -1,0 +1,316 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4be25301edbda649b830bff894d8399, type: 3}
+  m_Name: ExhibitInfoCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::Bugatti.Museum.ExhibitInfoCatalog
+  exhibits:
+  - id: M-01
+    french: "Ensemble moteur et bo\xEEte"
+    english: Engine and Gearbox Assembly
+    category: "M\xE9canique W16"
+    description: "Cet ensemble r\xE9unit le moteur, qui produit un couple, et la
+      bo\xEEte de vitesses, qui adapte ce couple aux besoins du v\xE9hicule. Les
+      rapports courts facilitent le d\xE9marrage, tandis que les rapports longs permettent
+      de rouler \xE0 vitesse \xE9lev\xE9e avec un r\xE9gime moteur adapt\xE9."
+    function: "Transforme l\u2019\xE9nergie du moteur en effort aux roues."
+    image: {fileID: 2800000, guid: da062a9e325abdc489e5bf8161818ae6, type: 3}
+    audio: {fileID: 8300000, guid: e59c4c9bef3deaf4d812b1b63d5897b0, type: 3}
+    optimizedPrefab: {fileID: 3886437764271609461, guid: a8f75b31637aa184690eb75f74607f49, type: 3}
+    interactive: 1
+  - id: M-02
+    french: Bloc-moteur
+    english: Engine Block
+    category: "M\xE9canique W16"
+    description: "Le bloc forme la structure principale du moteur. Il accueille les
+      cylindres et participe au maintien du vilebrequin. Il doit r\xE9sister aux
+      efforts r\xE9p\xE9t\xE9s de combustion et rester suffisamment rigide pour que
+      les pi\xE8ces mobiles conservent leur alignement malgr\xE9 les variations de
+      temp\xE9rature."
+    function: Supporte et aligne les principaux organes du moteur.
+    image: {fileID: 2800000, guid: d5e0b740c59456d4c9de4d87fbab107b, type: 3}
+    audio: {fileID: 8300000, guid: 77c33a3d39f0f864496098678973c696, type: 3}
+    optimizedPrefab: {fileID: 7865781496358398439, guid: df4287ec9b2924741a0fb8bcb23b73a9, type: 3}
+    interactive: 1
+  - id: M-03
+    french: "Culasse et arbres \xE0 cames"
+    english: Cylinder Head and Camshafts
+    category: "M\xE9canique W16"
+    description: "La culasse ferme la partie sup\xE9rieure des cylindres et re\xE7oit
+      les soupapes. Les arbres \xE0 cames portent des profils qui commandent leur
+      ouverture. La synchronisation avec le vilebrequin permet \xE0 l\u2019air d\u2019entrer
+      et aux gaz br\xFBl\xE9s de sortir au bon moment du cycle."
+    function: "Coordonne les \xE9changes de gaz avec le mouvement des pistons."
+    image: {fileID: 2800000, guid: 2a36f9281139b144c9fd05e6ea14f5e7, type: 3}
+    audio: {fileID: 8300000, guid: 5e81aada6a8d5374e8dc70ed69800c3a, type: 3}
+    optimizedPrefab: {fileID: 2490925977092126402, guid: 30430ef1a3655c249ad91c622504154f, type: 3}
+    interactive: 1
+  - id: M-04
+    french: Vilebrequin
+    english: Crankshaft
+    category: "M\xE9canique W16"
+    description: "Les bielles transmettent au vilebrequin les efforts produits par
+      les pistons. Ses manetons sont d\xE9cal\xE9s par rapport \xE0 l\u2019axe de
+      rotation, ce qui transforme leur mouvement de va-et-vient en couple. Les contrepoids
+      contribuent \xE0 \xE9quilibrer les masses en mouvement et \xE0 limiter les
+      vibrations."
+    function: Convertit le mouvement alternatif des pistons en rotation.
+    image: {fileID: 2800000, guid: 695b5de5fae175641b5758dfbdec9079, type: 3}
+    audio: {fileID: 8300000, guid: 5ddef298c68e7164f80ba53ce9735fea, type: 3}
+    optimizedPrefab: {fileID: 5597522810494938871, guid: 67d1cbb7cda02424fa401290e85429e1, type: 3}
+    interactive: 1
+  - id: M-05
+    french: "Collecteur d\u2019admission"
+    english: Intake Manifold
+    category: "M\xE9canique W16"
+    description: "Le collecteur re\xE7oit l\u2019air d\u2019admission et le r\xE9partit
+      entre les conduits qui alimentent les cylindres. La forme et la longueur de
+      ces conduits influencent les pertes de charge et la r\xE9gularit\xE9 du remplissage.
+      Une r\xE9partition homog\xE8ne aide les cylindres \xE0 travailler dans des
+      conditions comparables."
+    function: "Distribue l\u2019air d\u2019admission aux diff\xE9rents cylindres."
+    image: {fileID: 2800000, guid: 4400d9762f1935243802f5d9a7d4af87, type: 3}
+    audio: {fileID: 8300000, guid: 1d19939567f90294d8e71355b94a9e37, type: 3}
+    optimizedPrefab: {fileID: 2899322029208820851, guid: 8bb0d152a368fb548b4ee823c8ab772e, type: 3}
+    interactive: 1
+  - id: M-06
+    french: Pompe auxiliaire
+    english: Auxiliary Pump
+    category: "M\xE9canique W16"
+    description: "Une pompe auxiliaire fournit un d\xE9bit \xE0 un circuit qui doit
+      fonctionner selon ses propres besoins. Selon l\u2019application, elle peut
+      servir \xE0 la lubrification, au refroidissement ou \xE0 un autre service du
+      v\xE9hicule. L\u2019identification du circuit pr\xE9cis de cette pi\xE8ce n\xE9cessite
+      sa documentation."
+    function: "Assure la circulation d\u2019un fluide dans un circuit auxiliaire."
+    image: {fileID: 2800000, guid: 1253e030303486c4fa52779f92f84ae1, type: 3}
+    audio: {fileID: 8300000, guid: abe52918165322944a7632edb2afb664, type: 3}
+    optimizedPrefab: {fileID: 7518600323909852550, guid: bfbe219409728394ebcf5f7b68cf938d, type: 3}
+    interactive: 1
+  - id: M-07
+    french: Rampe de fluide et raccords
+    english: Fluid Rail with Fittings
+    category: "M\xE9canique W16"
+    description: "Une rampe regroupe plusieurs sorties autour d\u2019un conduit commun.
+      Les raccords permettent de brancher des conduites et d\u2019assurer leur \xE9tanch\xE9it\xE9.
+      Cette disposition simplifie l\u2019alimentation de plusieurs organes et leur
+      entretien. Le fluide distribu\xE9 d\xE9pend du circuit auquel appartient la
+      pi\xE8ce."
+    function: Achemine un fluide vers plusieurs points de raccordement.
+    image: {fileID: 2800000, guid: 6cfce167f9e37254da07759faf08d636, type: 3}
+    audio: {fileID: 8300000, guid: 2d1d4b1915bbb7f4faf87b425db049c7, type: 3}
+    optimizedPrefab: {fileID: 3851779448484961354, guid: 16fdf597262766844a01507ead285fee, type: 3}
+    interactive: 1
+  - id: M-08
+    french: Pistons
+    english: Pistons
+    category: "M\xE9canique W16"
+    description: "Un piston coulisse dans un cylindre. Sous l\u2019effet de la pression
+      des gaz, il transmet un effort \xE0 la bielle par son axe. Les segments participent
+      \xE0 l\u2019\xE9tanch\xE9it\xE9 et au contr\xF4le de l\u2019huile, deux conditions
+      importantes pour limiter les pertes et l\u2019usure."
+    function: "Transmettent aux bielles la pouss\xE9e exerc\xE9e par les gaz."
+    image: {fileID: 2800000, guid: f1d68ea4077c9ca4b89d858b20711fe7, type: 3}
+    audio: {fileID: 8300000, guid: 7804d0c2237cd3a45a0e7e591a868663, type: 3}
+    optimizedPrefab: {fileID: 5109193008851265671, guid: 4a45b9014f87bfb4d8c98301bb62401b, type: 3}
+    interactive: 1
+  - id: M-09
+    french: Bielles
+    english: Connecting Rods
+    category: "M\xE9canique W16"
+    description: "Une bielle relie l\u2019axe du piston \xE0 un maneton du vilebrequin.
+      Ses articulations permettent de transmettre des efforts tout en changeant continuellement
+      d\u2019angle. Elle subit des charges altern\xE9es de traction et de compression,
+      d\u2019o\xF9 l\u2019importance de sa r\xE9sistance et de la ma\xEEtrise de
+      sa masse."
+    function: Relient les pistons aux manetons du vilebrequin.
+    image: {fileID: 2800000, guid: 0d620884f08676c4a87735637da174da, type: 3}
+    audio: {fileID: 8300000, guid: d968c33f0aa36c541ac0a2075a27466d, type: 3}
+    optimizedPrefab: {fileID: 2851159791998950985, guid: 1054740c2eb15d44fbe0f2be23c83ef4, type: 3}
+    interactive: 1
+  - id: M-10
+    french: Turbocompresseurs
+    english: Turbochargers
+    category: "M\xE9canique W16"
+    description: "Les gaz d\u2019\xE9chappement entra\xEEnent une turbine reli\xE9e
+      \xE0 un compresseur. Ce dernier augmente la pression de l\u2019air admis, ce
+      qui permet de faire entrer davantage d\u2019air dans les cylindres. La compression
+      \xE9l\xE8ve aussi la temp\xE9rature de l\u2019air, d\u2019o\xF9 l\u2019int\xE9r\xEAt
+      d\u2019un \xE9changeur en aval."
+    function: "Utilisent l\u2019\xE9nergie de l\u2019\xE9chappement pour comprimer
+      l\u2019air d\u2019admission."
+    image: {fileID: 2800000, guid: 391b2e076a26e8445bbce94f94cc95ee, type: 3}
+    audio: {fileID: 8300000, guid: 82caff85144e6374caeaa77b1f8ff101, type: 3}
+    optimizedPrefab: {fileID: 8877972240034588348, guid: b9e259424fa5ac54580e26da67afcbc2, type: 3}
+    interactive: 1
+  - id: M-11
+    french: "Collecteur d\u2019\xE9chappement"
+    english: Exhaust Manifold
+    category: "M\xE9canique W16"
+    description: "Le collecteur rassemble les gaz br\xFBl\xE9s issus de plusieurs
+      cylindres et les dirige vers le circuit d\u2019\xE9chappement. Sur un moteur
+      suraliment\xE9, il peut les acheminer vers une turbine. Ses conduits doivent
+      supporter des temp\xE9ratures \xE9lev\xE9es et des variations de pression r\xE9p\xE9t\xE9es."
+    function: Regroupe et dirige les gaz qui quittent les cylindres.
+    image: {fileID: 2800000, guid: c7a7342e852d19d458514d6a0b8e3bb6, type: 3}
+    audio: {fileID: 8300000, guid: a81c79f1be80e004a9e0a430c749178b, type: 3}
+    optimizedPrefab: {fileID: 1148822611726772329, guid: d1b48dfe9b30b8f45baa8e45743492cf, type: 3}
+    interactive: 1
+  - id: M-12
+    french: "\xC9changeur de suralimentation"
+    english: Intercooler
+    category: "M\xE9canique W16"
+    description: "La compression chauffe l\u2019air d\u2019admission. L\u2019\xE9changeur
+      transf\xE8re une partie de cette chaleur \xE0 un autre flux, par exemple de
+      l\u2019air ambiant ou un liquide de refroidissement. L\u2019air refroidi est
+      plus dense \xE0 pression \xE9gale, ce qui aide \xE0 maintenir un remplissage
+      efficace des cylindres."
+    function: "Refroidit l\u2019air comprim\xE9 avant son admission dans le moteur."
+    image: {fileID: 2800000, guid: c42cb1b81306f264fa535d816aaba81c, type: 3}
+    audio: {fileID: 8300000, guid: dee4669a8dbc40c4eb6b9b7d9f279af4, type: 3}
+    optimizedPrefab: {fileID: 3594967354678235896, guid: bc74f889a05e3cc44a338ca6c622441a, type: 3}
+    interactive: 1
+  - id: M-13
+    french: Radiateur
+    english: Radiator
+    category: "M\xE9canique W16"
+    description: "Un radiateur fait circuler un liquide chaud dans des conduits entour\xE9s
+      d\u2019ailettes. L\u2019air qui traverse ces ailettes emporte une partie de
+      la chaleur. Ce m\xE9canisme contribue \xE0 maintenir la temp\xE9rature du circuit
+      dans sa plage utile, notamment lorsque le v\xE9hicule fournit un effort prolong\xE9."
+    function: "\xC9vacue vers l\u2019air la chaleur transport\xE9e par un liquide."
+    image: {fileID: 2800000, guid: da915e4a6bddf5f449517a30b5514a7c, type: 3}
+    audio: {fileID: 0}
+    optimizedPrefab: {fileID: 3067626210035358914, guid: fe324bffe5a0af14093ef2d5b6eb5945, type: 3}
+    interactive: 1
+  - id: M-14
+    french: Injecteurs
+    english: Injectors
+    category: "M\xE9canique W16"
+    description: "Un injecteur est une valve command\xE9e qui lib\xE8re une quantit\xE9
+      d\xE9termin\xE9e de carburant. Son ouverture et la qualit\xE9 de la pulv\xE9risation
+      influencent le m\xE9lange et la combustion. Selon l\u2019architecture du moteur,
+      le carburant peut \xEAtre inject\xE9 dans un conduit d\u2019admission ou directement
+      dans le cylindre."
+    function: "Dosent et d\xE9livrent le carburant au moment voulu."
+    image: {fileID: 2800000, guid: 75aa99c3be7b3e44ab992c142766aae1, type: 3}
+    audio: {fileID: 8300000, guid: 08654a37d4dba274cb077f1a58ebde3e, type: 3}
+    optimizedPrefab: {fileID: 6093034501070030725, guid: 64532de347733d04ebe5a22b3f872aa1, type: 3}
+    interactive: 1
+  - id: M-15
+    french: "Bougies d\u2019allumage"
+    english: Spark Plugs
+    category: "M\xE9canique W16"
+    description: "Dans un moteur \xE0 allumage command\xE9, la bougie cr\xE9e une
+      \xE9tincelle entre ses \xE9lectrodes. Cette \xE9tincelle d\xE9clenche la combustion
+      du m\xE9lange au moment choisi par le syst\xE8me d\u2019allumage. La bougie
+      doit rester fiable malgr\xE9 la pression, la chaleur et les d\xE9p\xF4ts qui
+      se forment dans la chambre."
+    function: "D\xE9clenchent la combustion par une \xE9tincelle."
+    image: {fileID: 2800000, guid: fb54c06683aa64449bef34b1ec6a9c6c, type: 3}
+    audio: {fileID: 8300000, guid: a1737c3d9b253fe459a4197ba121cd74, type: 3}
+    optimizedPrefab: {fileID: 1067689927141823950, guid: 1e45b635d1a6571438b28a7ad980918b, type: 3}
+    interactive: 1
+  - id: M-16
+    french: Volant moteur et embrayage
+    english: Flywheel and Clutch
+    category: "M\xE9canique W16"
+    description: "Le volant moteur ajoute de l\u2019inertie \xE0 la rotation du vilebrequin
+      et aide \xE0 lisser les variations de r\xE9gime. Un embrayage permet de transmettre
+      ou d\u2019interrompre progressivement le couple entre le moteur et la transmission.
+      La disposition exacte d\xE9pend de l\u2019architecture de la bo\xEEte."
+    function: "R\xE9gularisent la rotation et transmettent le couple vers la bo\xEEte."
+    image: {fileID: 2800000, guid: 35eea73d58570de47b4b55ac57674c4d, type: 3}
+    audio: {fileID: 8300000, guid: 3af803a74c2e7c541a618f0dd3a0e5e2, type: 3}
+    optimizedPrefab: {fileID: 5208001621914250900, guid: 9d6b0309b45c6d945a78d477402faf40, type: 3}
+    interactive: 1
+  - id: M-17
+    french: "Bo\xEEte de vitesses"
+    english: Gearbox
+    category: "M\xE9canique W16"
+    description: "La bo\xEEte de vitesses offre plusieurs rapports entre le moteur
+      et les roues. Un rapport court favorise l\u2019effort aux roues, tandis qu\u2019un
+      rapport long r\xE9duit le r\xE9gime moteur \xE0 vitesse donn\xE9e. L\u2019\xE9tagement
+      des rapports permet de choisir un compromis adapt\xE9 \xE0 chaque situation
+      de conduite."
+    function: Adapte la vitesse de rotation et le couple transmis.
+    image: {fileID: 2800000, guid: 2e6e1f373158e8e4cb8c67fa5c99dae5, type: 3}
+    audio: {fileID: 8300000, guid: 039955f46fe847c49a7cfd47085e88d2, type: 3}
+    optimizedPrefab: {fileID: 3513573193164197947, guid: 6abe611e94c075d4fa3941bfd0a04290, type: 3}
+    interactive: 1
+  - id: V-01
+    french: Essieu avant
+    english: Front Axle
+    category: Automobile
+    description: "L\u2019ensemble avant relie les roues \xE0 la structure du v\xE9hicule
+      par des \xE9l\xE9ments de suspension et de direction. Il guide leur mouvement
+      lorsque le v\xE9hicule tourne ou franchit une irr\xE9gularit\xE9. Sa g\xE9om\xE9trie
+      contribue au maintien du contact des pneus avec la route sous charge."
+    function: "Participe au guidage des roues avant et \xE0 la tenue de route."
+    image: {fileID: 2800000, guid: d3bb6756311d87f4690bcde32ef50f37, type: 3}
+    audio: {fileID: 8300000, guid: 1db6f71eec7979c47af326b191b40c21, type: 3}
+    optimizedPrefab: {fileID: 5538948427193609709, guid: 9e9fef31cf25da74d8d2c3ac55985d9b, type: 3}
+    interactive: 1
+  - id: V-06
+    french: "Roue compl\xE8te"
+    english: Complete Wheel
+    category: Automobile
+    description: "La roue compl\xE8te associe une jante et un pneu. La jante supporte
+      le pneu et transmet les efforts au moyeu. Le pneu forme la surface de contact
+      avec la route, ce qui influence l\u2019adh\xE9rence, le freinage et le confort
+      sur les irr\xE9gularit\xE9s."
+    function: "Transmet \xE0 la route les efforts de freinage et de guidage."
+    image: {fileID: 2800000, guid: 2da7bab30db676e4882e6581d2b10ec6, type: 3}
+    audio: {fileID: 8300000, guid: 72d4397dc45227244a760c34ac8edcdc, type: 3}
+    optimizedPrefab: {fileID: 7956235515225910096, guid: e24cbc20d3216da409fc3a8cac96d819, type: 3}
+    interactive: 1
+  - id: V-07
+    french: "Si\xE8ge sport"
+    english: Sport Seat
+    category: Automobile
+    description: "Un si\xE8ge sport soutient le corps tout en limitant ses d\xE9placements
+      lat\xE9raux lors des virages. Son assise et son dossier aident \xE0 maintenir
+      une position stable vis-\xE0-vis du volant et des commandes. Le confort, la
+      visibilit\xE9 et le maintien d\xE9pendent aussi des r\xE9glages et de la morphologie
+      de l\u2019occupant."
+    function: "Maintient l\u2019occupant dans une position de conduite stable."
+    image: {fileID: 2800000, guid: 983ec3b5e9d2cae46b1104eb5ea49419, type: 3}
+    audio: {fileID: 8300000, guid: ffb5f3c61275bb84cb4ea518869aed08, type: 3}
+    optimizedPrefab: {fileID: 7700573659853291643, guid: 8f69044d60e043d428a1fcadf289894e, type: 3}
+    interactive: 1
+  - id: V-08
+    french: Tableau de bord
+    english: Dashboard
+    category: Automobile
+    description: "Le tableau de bord place les principales informations dans le champ
+      de vision du conducteur et regroupe des commandes accessibles depuis le si\xE8ge.
+      Sa forme influence la lisibilit\xE9, l\u2019ergonomie et la visibilit\xE9 vers
+      l\u2019ext\xE9rieur. Il participe \xE9galement \xE0 l\u2019int\xE9gration des
+      \xE9quipements dans l\u2019habitacle."
+    function: Rassemble les informations et commandes utiles au conducteur.
+    image: {fileID: 2800000, guid: 3d07bd16f99d6bf45894dc1b1d7638fd, type: 3}
+    audio: {fileID: 8300000, guid: 9118ab2a63d2548409d59ea12002decc, type: 3}
+    optimizedPrefab: {fileID: 6062644944848835150, guid: 8a2317d04b6b98f49aede6279d5a37af, type: 3}
+    interactive: 1
+  - id: VehicleOverview
+    french: "V\xE9hicule complet"
+    english: Vehicle Overview
+    category: Accueil
+    description: "Cette vue d\u2019ensemble permet de situer les pi\xE8ces expos\xE9es
+      dans le v\xE9hicule. Rep\xE9rez l\u2019habitacle, les roues et les volumes
+      de la carrosserie, puis comparez-les aux organes du moteur et de la transmission
+      pr\xE9sent\xE9s dans le mus\xE9e. Chaque ensemble remplit une fonction dans
+      le syst\xE8me global."
+    function: "Relie les organes pr\xE9sent\xE9s aux fonctions du v\xE9hicule entier."
+    image: {fileID: 2800000, guid: 4c6e9676a86caaf40abc8653a5184be4, type: 3}
+    audio: {fileID: 8300000, guid: 9491b01973bad8a43ba658131c042c21, type: 3}
+    optimizedPrefab: {fileID: 7477585717271902404, guid: 384d0a3625ff47347a2a796d77e87805, type: 3}
+    interactive: 0

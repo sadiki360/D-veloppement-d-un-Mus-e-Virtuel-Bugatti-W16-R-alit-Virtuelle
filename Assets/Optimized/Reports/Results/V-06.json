@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "id": "V-06",
+  "fingerprint": "f05b835654973313fd9213bebce3c81e9846685fc0469b69a2f460fb8b6fefa9",
+  "sourceHash": "f391d9d6a53211787e835ee78dece645170ecea91fade20b459b7dfb9cbc6fed",
+  "toolkitHash": "017d7017fcc1d1b79af62adeffb005db22b5636bfb88255eb984dfaa6a1e33db",
+  "before": {
+    "format": "GLTF",
+    "fileBytes": 4643,
+    "totalBytes": 8422905,
+    "meshes": 1,
+    "vertices": 9507,
+    "triangles": 15591,
+    "sceneTriangles": 15591,
+    "submeshes": 1,
+    "materials": 1,
+    "textures": 3,
+    "images": [
+      {
+        "name": "textures/Chiron_wheelsShdr_baseColor.png",
+        "encoding": "png",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2733763,
+        "roles": [
+          "baseColorTexture"
+        ]
+      },
+      {
+        "name": "textures/Chiron_wheelsShdr_metallicRoughness.png",
+        "encoding": "png",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2831127,
+        "roles": [
+          "metallicRoughnessTexture"
+        ]
+      },
+      {
+        "name": "textures/Chiron_wheelsShdr_normal.png",
+        "encoding": "png",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2209944,
+        "roles": [
+          "normalTexture"
+        ]
+      }
+    ],
+    "dimensions": [
+      25.591568,
+      65.2290344,
+      65.2292252
+    ],
+    "animations": 0,
+    "skins": 0,
+    "meshInstances": 1,
+    "repeatedInstances": 0,
+    "duplicateMeshes": 0,
+    "geometryBytes": 643428,
+    "rgbaMipBytes": 67108864,
+    "materialExtensions": [],
+    "alphaMaterials": 0,
+    "complexity": "Légère",
+    "target": 16000
+  },
+  "variants": [
+    {
+      "lod": 0,
+      "path": "Assets/Optimized/Models/V-06.glb",
+      "budget": 16000,
+      "bytes": 645860,
+      "sha256": "97ebdcba2532ae986becbce7776716feb2bef111d44ed36b53e6b17500ca6382",
+      "dimensions": [
+        25.591568,
+        65.2290344,
+        65.2292252
+      ],
+      "vertices": 9507,
+      "triangles": 15591,
+      "geometryBytes": 643428,
+      "dimensionDrift": 0.0
+    },
+    {
+      "lod": 1,
+      "path": "Assets/Optimized/Meshes/V-06-LOD1.glb",
+      "budget": 7016,
+      "bytes": 322044,
+      "sha256": "83bc27ef46cd2391c54ece9fdd10a065f569ba3e6b5d8aae59660a468a30b63f",
+      "dimensions": [
+        25.591568,
+        65.2290344,
+        65.2292252
+      ],
+      "vertices": 5781,
+      "triangles": 7021,
+      "geometryBytes": 319614,
+      "dimensionDrift": 0.0
+    },
+    {
+      "lod": 2,
+      "path": "Assets/Optimized/Meshes/V-06-LOD2.glb",
+      "budget": 2806,
+      "bytes": 158076,
+      "sha256": "b89d3115d821a19308e5532e7e952f97781e2068d44351a3560c65c131c56072",
+      "dimensions": [
+        25.591568,
+        65.2290344,
+        65.2292252
+      ],
+      "vertices": 2891,
+      "triangles": 2813,
+      "geometryBytes": 155646,
+      "dimensionDrift": 0.0
+    }
+  ],
+  "textureVariants": [
+    {
+      "path": "Assets/Optimized/Textures/e843a8d1d156052d03e0ad61-srgb.png",
+      "width": 1024,
+      "height": 1024,
+      "maxSize": 1024,
+      "srgb": true,
+      "normal": false,
+      "wrapU": 10497,
+      "wrapV": 10497,
+      "mag": 9729,
+      "minFilter": 9987,
+      "bytes": 788217,
+      "sha256": "2fe7435b493097fff19907c7db1c3f50b7e87dea5878a7bde86b87df254da939",
+      "roles": [
+        "baseColorTexture"
+      ]
+    },
+    {
+      "path": "Assets/Optimized/Textures/d0bf3e9b6b1b1462c981acea-linear.png",
+      "width": 1024,
+      "height": 1024,
+      "maxSize": 1024,
+      "srgb": false,
+      "normal": false,
+      "wrapU": 10497,
+      "wrapV": 10497,
+      "mag": 9729,
+      "minFilter": 9987,
+      "bytes": 970424,
+      "sha256": "4859f20b8f6663b39e12ac3b4476906f3172fa70b530e346b8404f406fcad40e",
+      "roles": [
+        "metallicRoughnessTexture"
+      ]
+    },
+    {
+      "path": "Assets/Optimized/Textures/57f87526855ccb42dbf354ff-normal.png",
+      "width": 1024,
+      "height": 1024,
+      "maxSize": 1024,
+      "srgb": false,
+      "normal": true,
+      "wrapU": 10497,
+      "wrapV": 10497,
+      "mag": 9729,
+      "minFilter": 9987,
+      "bytes": 1439701,
+      "sha256": "c7e0c1ce096b0424a577fa3db153c82d6d1f5f401b61533442fa6f65c8c894f8",
+      "roles": [
+        "normalTexture"
+      ]
+    }
+  ],
+  "optimizedBytes": 4324322,
+  "status": "Contrôle visuel requis",
+  "warnings": []
+}

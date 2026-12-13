@@ -1,0 +1,254 @@
+{
+  "schema": 1,
+  "id": "VehicleOverview",
+  "fingerprint": "10926d3ac68f3e887fa5fa31187cbc09f3bab49c47b2adceeefe6f869bb46ba4",
+  "sourceHash": "c131a8bcb58e0e0cb7ebda31398f76aa7a24206b1c0e86cbf9b25c82a9b3970e",
+  "toolkitHash": "017d7017fcc1d1b79af62adeffb005db22b5636bfb88255eb984dfaa6a1e33db",
+  "before": {
+    "format": "GLTF",
+    "fileBytes": 47678,
+    "totalBytes": 9716770,
+    "meshes": 27,
+    "vertices": 215950,
+    "triangles": 220600,
+    "sceneTriangles": 220600,
+    "submeshes": 27,
+    "materials": 19,
+    "textures": 6,
+    "images": [
+      {
+        "name": "textures/lavoiturecsr2_badge__env_50_spec_baseColor.png",
+        "encoding": "png",
+        "width": 512,
+        "height": 512,
+        "bytes": 56338,
+        "roles": [
+          "baseColorTexture"
+        ]
+      },
+      {
+        "name": "textures/lavoiturecsr2_grille1__env_50_spec_baseColor.png",
+        "encoding": "png",
+        "width": 128,
+        "height": 128,
+        "bytes": 5472,
+        "roles": [
+          "baseColorTexture"
+        ]
+      },
+      {
+        "name": "textures/lavoiturecsr2_grille2__env_50_spec_baseColor.png",
+        "encoding": "png",
+        "width": 256,
+        "height": 256,
+        "bytes": 2968,
+        "roles": [
+          "baseColorTexture"
+        ]
+      },
+      {
+        "name": "textures/lavoiturecsr2_grille3__env_50_spec_baseColor.png",
+        "encoding": "png",
+        "width": 64,
+        "height": 64,
+        "bytes": 1149,
+        "roles": [
+          "baseColorTexture"
+        ]
+      },
+      {
+        "name": "textures/lavoiturecsr2_textured2a__spec_baseColor.png",
+        "encoding": "png",
+        "width": 32,
+        "height": 32,
+        "bytes": 96,
+        "roles": [
+          "baseColorTexture"
+        ]
+      },
+      {
+        "name": "textures/lavoiturecsr2_wheel__env_50_spec_baseColor.png",
+        "encoding": "png",
+        "width": 512,
+        "height": 512,
+        "bytes": 45469,
+        "roles": [
+          "baseColorTexture"
+        ]
+      }
+    ],
+    "dimensions": [
+      94.4627991,
+      54.3033981,
+      212.5272064
+    ],
+    "animations": 0,
+    "skins": 0,
+    "meshInstances": 27,
+    "repeatedInstances": 0,
+    "duplicateMeshes": 0,
+    "geometryBytes": 9557600,
+    "rgbaMipBytes": 3260416,
+    "materialExtensions": [],
+    "alphaMaterials": 4,
+    "complexity": "Élevée",
+    "target": 125000
+  },
+  "variants": [
+    {
+      "lod": 0,
+      "path": "Assets/Optimized/Models/VehicleOverview.glb",
+      "budget": 125000,
+      "bytes": 5541176,
+      "sha256": "74da62131bcc4b1e7ba2bca246f27c2f67e6c5b48346d6d977685900f71c91da",
+      "dimensions": [
+        94.4533997,
+        54.3033981,
+        212.5272064
+      ],
+      "vertices": 148797,
+      "triangles": 125398,
+      "geometryBytes": 5513892,
+      "dimensionDrift": 0.0001
+    },
+    {
+      "lod": 1,
+      "path": "Assets/Optimized/Meshes/VehicleOverview-LOD1.glb",
+      "budget": 56250,
+      "bytes": 2868840,
+      "sha256": "47b74705834b0fbc202c91105d5bed1c5afdde84b60d9b929bec5b4812edcaca",
+      "dimensions": [
+        94.4533997,
+        54.3033981,
+        212.5272064
+      ],
+      "vertices": 78268,
+      "triangles": 56175,
+      "geometryBytes": 2841626,
+      "dimensionDrift": 0.0001
+    },
+    {
+      "lod": 2,
+      "path": "Assets/Optimized/Meshes/VehicleOverview-LOD2.glb",
+      "budget": 22500,
+      "bytes": 1305672,
+      "sha256": "a1673eb7a9e7f9c2f46756347e570a50aa3b2a072348c9b7d905d512eaed404a",
+      "dimensions": [
+        94.4533997,
+        54.3033981,
+        212.5272064
+      ],
+      "vertices": 35727,
+      "triangles": 22548,
+      "geometryBytes": 1278552,
+      "dimensionDrift": 0.0001
+    }
+  ],
+  "textureVariants": [
+    {
+      "path": "Assets/Optimized/Textures/d2c56474b5e4f3c996a5cbf1-srgb.png",
+      "width": 512,
+      "height": 512,
+      "maxSize": 2048,
+      "srgb": true,
+      "normal": false,
+      "wrapU": 10497,
+      "wrapV": 10497,
+      "mag": 9729,
+      "minFilter": 9987,
+      "bytes": 56338,
+      "sha256": "727bc0a2edabe6a2332bf87a626f2585c982c321f7130e90c5141b1de8b68a34",
+      "roles": [
+        "baseColorTexture"
+      ]
+    },
+    {
+      "path": "Assets/Optimized/Textures/992def86ba3b7367eed61981-srgb.png",
+      "width": 128,
+      "height": 128,
+      "maxSize": 2048,
+      "srgb": true,
+      "normal": false,
+      "wrapU": 10497,
+      "wrapV": 10497,
+      "mag": 9729,
+      "minFilter": 9987,
+      "bytes": 5472,
+      "sha256": "243e0c86b3804217593d6fe3645c2d96838e2e759cd475a15a6c968362f6d6d3",
+      "roles": [
+        "baseColorTexture"
+      ]
+    },
+    {
+      "path": "Assets/Optimized/Textures/19173ea8c8ee99c1512fa4ba-srgb.png",
+      "width": 256,
+      "height": 256,
+      "maxSize": 2048,
+      "srgb": true,
+      "normal": false,
+      "wrapU": 10497,
+      "wrapV": 10497,
+      "mag": 9729,
+      "minFilter": 9987,
+      "bytes": 2968,
+      "sha256": "067c1532ea740236ea617f3630c0329426c5d212c656b5d7d28670fdab94672b",
+      "roles": [
+        "baseColorTexture"
+      ]
+    },
+    {
+      "path": "Assets/Optimized/Textures/a9becf3380c926a3fcf96ac4-srgb.png",
+      "width": 64,
+      "height": 64,
+      "maxSize": 2048,
+      "srgb": true,
+      "normal": false,
+      "wrapU": 10497,
+      "wrapV": 10497,
+      "mag": 9729,
+      "minFilter": 9987,
+      "bytes": 1149,
+      "sha256": "cd0faf12176e9e690059ebf0ea50b193863fc4291e41ce01cdc84b821ba471f3",
+      "roles": [
+        "baseColorTexture"
+      ]
+    },
+    {
+      "path": "Assets/Optimized/Textures/4bb5ba1e353f4fdc9e3bcb2a-srgb.png",
+      "width": 32,
+      "height": 32,
+      "maxSize": 2048,
+      "srgb": true,
+      "normal": false,
+      "wrapU": 10497,
+      "wrapV": 10497,
+      "mag": 9729,
+      "minFilter": 9987,
+      "bytes": 96,
+      "sha256": "63d1b24fb23cd94bd15f2e3fe7af5d6505accb012fab42d6951b72b2ecbf9678",
+      "roles": [
+        "baseColorTexture"
+      ]
+    },
+    {
+      "path": "Assets/Optimized/Textures/f0b3958b922c89d5fcdeaaaa-srgb.png",
+      "width": 512,
+      "height": 512,
+      "maxSize": 2048,
+      "srgb": true,
+      "normal": false,
+      "wrapU": 10497,
+      "wrapV": 10497,
+      "mag": 9729,
+      "minFilter": 9987,
+      "bytes": 45469,
+      "sha256": "b822b16c232e00be5611ce6e136db948011f8f02e8c968285f477a631901be95",
+      "roles": [
+        "baseColorTexture"
+      ]
+    }
+  ],
+  "optimizedBytes": 9827180,
+  "status": "Contrôle visuel requis",
+  "warnings": []
+}

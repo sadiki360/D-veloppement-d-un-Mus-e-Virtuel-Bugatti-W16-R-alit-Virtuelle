@@ -1,0 +1,41 @@
+fileFormatVersion: 2
+guid: 5c1ead1ba657a914abc8e1aea2e26652
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 715df9372183c47e389bb6e19fbc3b52, type: 3}
+  editorImportSettings:
+    generateSecondaryUVSet: 0
+  importSettings:
+    nodeNameMethod: 1
+    animationMethod: 2
+    generateMipMaps: 1
+    texturesReadable: 0
+    defaultMinFilterMode: 9729
+    defaultMagFilterMode: 9729
+    anisotropicFilterLevel: 1
+  instantiationSettings:
+    mask: -1
+    layer: 0
+    skinUpdateWhenOffscreen: 1
+    lightIntensityFactor: 1
+    sceneObjectCreation: 2
+  assetDependencies:
+  - type: 1
+    originalUri: Assets\Optimized\Textures\dfe40ecee5c4c89b2baca23a-normal.png
+    assetPath: Assets\Optimized\Textures\dfe40ecee5c4c89b2baca23a-normal.png
+  - type: 1
+    originalUri: Assets\Optimized\Textures\ba80af4698530d3e0807057b-srgb.png
+    assetPath: Assets\Optimized\Textures\ba80af4698530d3e0807057b-srgb.png
+  - type: 1
+    originalUri: Assets\Optimized\Textures\1073a39930f9b187f1785d96-linear.png
+    assetPath: Assets\Optimized\Textures\1073a39930f9b187f1785d96-linear.png
+  reportItems:
+  - type: 2
+    code: 20
+    messages:
+    - KHR_materials_specular
